@@ -1,0 +1,196 @@
+# Publications shown on the homepage, newest first.
+#
+# Fields: title, authors, venue, note (optional), year, url (optional),
+# blurb (optional one-line highlight), links (optional).
+# The site author's name is emphasized automatically; see author_highlight
+# in _config.yml. Preserve equal-contribution asterisks from the paper.
+# Long author lists use "et al." while keeping the site author's name visible.
+
+- title: "EasyPPO: Stabilizing the Critic Is Key"
+  authors: "Xuanyi Zhou*, Qiuyang Mang*, Huanzhi Mao*, Dacheng Li, Wenhao Chai, Mayank Mishra, Yichuan Wang, Karthik Narasimhan, Alvin Cheung, Joseph E. Gonzalez"
+  venue: "arXiv preprint"
+  url: "https://arxiv.org/abs/2609.36802"
+  blurb: "Stabilizes PPO for LLM reinforcement learning through actor-only overlong filtering, noise-normalized critic regression, and smaller critic mini-batches."
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2609.36802"
+    - label: "Project"
+      url: "https://easyppo.github.io/"
+    - label: "Code"
+      icon: "fab fa-github"
+      url: "https://github.com/EasyPPO/EasyPPO"
+
+- title: "BFCL Audio: An Audio Function Calling Evaluation for Large Language Models"
+  authors: "Huanzhi Mao, Aditya Ghai, Imra Dawoodani, Tony Ginart, Shishir G. Patil, John Emmons, Joseph E. Gonzalez"
+  venue: "ICML 2026"
+  url: "https://icml.cc/virtual/2026/poster/61489"
+  blurb: "Extends BFCL to spoken input with 6.2K expert-verified audio tool-use tasks, covering both pipelined ASR-to-LLM and end-to-end audio-in settings under controlled acoustic perturbations."
+  links:
+    - label: "Paper"
+      url: "https://openreview.net/forum?id=pgwHOpKkOp"
+    - label: "ICML"
+      url: "https://icml.cc/virtual/2026/poster/61489"
+    - label: "Blog"
+      url: "https://www.salesforce.com/blog/bfcl-audio-benchmark/"
+
+- title: "Assertion-Conditioned Compliance: A Provenance-Aware Vulnerability in Multi-Turn Tool-Calling Agents"
+  authors: "Daud Waqas*, Aaryamaan Golthi, Erika Hayashida, Huanzhi Mao*"
+  venue: "EACL 2026"
+  note: "Industry Track; * Project leads"
+  url: "https://aclanthology.org/2026.eacl-industry.47/"
+  blurb: "Measures how multi-turn tool-calling agents respond to misleading assertions from users and from tool outputs. I advised this work and co-led the project."
+  links:
+    - label: "Paper"
+      url: "https://aclanthology.org/2026.eacl-industry.47/"
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2512.00332"
+
+- title: "Characterizing Agents in Production"
+  authors: "Melissa Z. Pan*, Negar Arabzadeh*, Riccardo Cogo, Yuxuan Zhu, Alexander Xiong, Lakshya A. Agrawal, Huanzhi Mao, Emma Shen, et al."
+  venue: "ICML 2026"
+  note: "Oral; * Project co-leads; arXiv version titled \"Measuring Agents in Production\""
+  url: "https://icml.cc/virtual/2026/poster/61834"
+  links:
+    - label: "ICML"
+      url: "https://icml.cc/virtual/2026/poster/61834"
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2512.04123"
+
+- title: "FrontierCS: Evolving Challenges for Evolving Intelligence"
+  authors: "Qiuyang Mang*, Wenhao Chai*, Zhifei Li*, Huanzhi Mao*, Shang Zhou*, Alexander Du*, Hanchen Li*, Shu Liu*, et al."
+  venue: "ICML 2026"
+  url: "https://arxiv.org/abs/2512.15699"
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2512.15699"
+    - label: "ICML"
+      url: "https://icml.cc/virtual/2026/poster/61419"
+    - label: "Code"
+      icon: "fab fa-github"
+      url: "https://github.com/FrontierCS/Frontier-CS"
+
+- title: "AutoCode: LLMs as Problem Setters for Competitive Programming"
+  authors: "Shang Zhou*, Zihan Zheng*, Kaiyuan Liu*, Zeyu Shen*, Zerui Cheng*, Zexing Chen, Hansen He, Jianzhu Yao, Huanzhi Mao, Qiuyang Mang, et al."
+  venue: "ICLR 2026"
+  url: "https://openreview.net/forum?id=F96nsbbhXC"
+  links:
+    - label: "Paper"
+      url: "https://openreview.net/forum?id=F96nsbbhXC"
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2510.12803"
+
+- title: "SVG-EAR: Parameter-Free Linear Compensation for Sparse Video Generation via Error-aware Routing"
+  authors: "Xuanyi Zhou*, Qiuyang Mang*, Shuo Yang, Haocheng Xi, Jintao Zhang, Huanzhi Mao, Joseph E. Gonzalez, Kurt Keutzer, Ion Stoica, Alvin Cheung"
+  venue: "ECCV 2026"
+  url: "https://doi.org/10.1007/978-3-032-37359-5_10"
+  links:
+    - label: "Paper"
+      url: "https://doi.org/10.1007/978-3-032-37359-5_10"
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2603.08982"
+
+- title: "DeployBench: Benchmarking LLM Agents for Research Artifact Deployment"
+  authors: "Yuanli Wang, Yaoyao Qian, Yue Zhang, Hanhan Zhou, Jindan Huang, Tianfu Fu, Qiuyang Mang, Huanzhi Mao, Wenhao Chai, Wendong Fan, Liqiang Jing"
+  venue: "EMNLP 2026"
+  note: "Findings"
+  url: "https://arxiv.org/abs/2606.05238"
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2606.05238"
+    - label: "Code"
+      icon: "fab fa-github"
+      url: "https://github.com/pentium3/DeployBench"
+
+- title: "Continuum: Efficient and Robust Multi-Turn LLM Agent Scheduling with KV Cache Time-to-Live"
+  authors: "Hanchen Li*, Runyuan He*, Qiuyang Mang*, Qizheng Zhang, Huanzhi Mao, Xiaokun Chen, Hangrui Zhou, Huanchen Zhang, Alvin Cheung, Joseph Gonzalez, Ion Stoica"
+  venue: "ICLR 2026"
+  note: "LLA Workshop"
+  url: "https://arxiv.org/abs/2511.02230"
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2511.02230"
+
+- title: "CFLBench: Benchmarking Novel Control Flow Language Learning"
+  authors: "Aaroosh Rustagi, Jounghyuck Sohn, Thomas Peng, Mykaala Firdaus, Huanzhi Mao"
+  venue: "ICLR 2026"
+  note: "Workshop"
+  url: "https://openreview.net/forum?id=sWrN7kLp3A"
+  blurb: "A benchmark of 19 small deterministic programming languages that tests whether tool-augmented language models can learn unfamiliar control flow. I advised this work."
+  links:
+    - label: "Paper"
+      url: "https://openreview.net/forum?id=sWrN7kLp3A"
+
+- title: "Concurrency without Model Changes: Future-based Asynchronous Function Calling for LLMs"
+  authors: "Guangyu Feng, Huanzhi Mao, Prabal Dutta, Joseph E. Gonzalez"
+  venue: "arXiv preprint"
+  url: "https://arxiv.org/abs/2605.15077"
+  blurb: "An execution-layer framework that overlaps model decoding with tool execution by reasoning over symbolic futures, with no fine-tuning and no change to the function-calling protocol."
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2605.15077"
+
+- title: "OpenDeepThink: Parallel Reasoning via Bradley-Terry Aggregation"
+  authors: "Shang Zhou, Wenhao Chai, Kaiyuan Liu, Huanzhi Mao, Qiuyang Mang, Jingbo Shang"
+  venue: "arXiv preprint"
+  url: "https://arxiv.org/abs/2605.15177"
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2605.15177"
+
+- title: "FrontierSmith: Synthesizing Open-Ended Coding Problems at Scale"
+  authors: "Runyuan He*, Qiuyang Mang*, Shang Zhou, Kaiyuan Liu, Hanchen Li, Huanzhi Mao, Qizheng Zhang, Zerui Li, et al."
+  venue: "arXiv preprint"
+  url: "https://arxiv.org/abs/2605.14445"
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2605.14445"
+    - label: "Code"
+      icon: "fab fa-github"
+      url: "https://github.com/FrontierCS/FrontierSmith"
+
+- title: "The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models"
+  authors: "Shishir G. Patil, Huanzhi Mao, Fanjia Yan, Charlie Cheng-Jie Ji, Vishnu Suresh, Ion Stoica, Joseph E. Gonzalez"
+  venue: "ICML 2025"
+  url: "https://proceedings.mlr.press/v267/patil25a.html"
+  blurb: "The benchmark I lead. Evaluates LLM function calling via scalable abstract-syntax-tree matching across single-turn, crowdsourced live, multi-turn, and stateful agentic settings."
+  links:
+    - label: "Paper"
+      url: "https://proceedings.mlr.press/v267/patil25a.html"
+    - label: "Leaderboard"
+      url: "https://gorilla.cs.berkeley.edu/leaderboard.html"
+    - label: "Code"
+      icon: "fab fa-github"
+      url: "https://github.com/ShishirPatil/gorilla/tree/main/berkeley-function-call-leaderboard"
+
+- title: "MFCL Vision: Benchmarking Tool Use in Multimodal Large Language Models for Visual Reasoning Tasks"
+  authors: "Huanzhi Mao*, Jad Bendarkawi*, Evan Maxwell Turner*, Ritesh Sunil Chavan*, Kevin Zhu"
+  venue: "NeurIPS 2025"
+  note: "NORA Workshop, Spotlight"
+  url: "https://openreview.net/forum?id=vV4tC5rhw6"
+  blurb: "A benchmark of 250 expert-verified tasks across five image domains that measures how reliably multimodal LLMs turn visual input into correct tool calls."
+  links:
+    - label: "Paper"
+      url: "https://openreview.net/forum?id=vV4tC5rhw6"
+    - label: "NeurIPS"
+      url: "https://neurips.cc/virtual/2025/129836"
+
+- title: "The Danger of Overthinking: Examining the Reasoning-Action Dilemma in Agentic Tasks"
+  authors: "Alejandro Cuadron, Dacheng Li, Wenjie Ma, Xingyao Wang, Yichuan Wang, Siyuan Zhuang, Shu Liu, Luis Gaspar Schroeder, Tian Xia, Huanzhi Mao, Nicholas Thumiger, et al."
+  venue: "arXiv preprint"
+  url: "https://arxiv.org/abs/2502.08235"
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2502.08235"
+
+- title: "Gorilla OpenFunctions v2"
+  authors: "Charlie Cheng-Jie Ji*, Huanzhi Mao*, Fanjia Yan*, Shishir G. Patil, Tianjun Zhang, Ion Stoica, Joseph E. Gonzalez"
+  venue: "Technical Report"
+  note: "Equal contribution"
+  url: "https://gorilla.cs.berkeley.edu/blogs/7_open_functions_v2.html"
+  blurb: "An open-source function-calling model covering Python, Java, JavaScript and REST APIs, with parallel and multiple calls plus function-relevance detection."
+  links:
+    - label: "Report"
+      url: "https://gorilla.cs.berkeley.edu/blogs/7_open_functions_v2.html"
+    - label: "Model"
+      icon: "fab fa-github"
+      url: "https://huggingface.co/gorilla-llm/gorilla-openfunctions-v2"

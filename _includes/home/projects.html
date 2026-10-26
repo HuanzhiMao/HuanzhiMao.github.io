@@ -1,0 +1,25 @@
+{% comment %}
+  Project list. Entries come from _data/projects.yml.
+{% endcomment %}
+<ul class="projects">
+  {% for project in site.data.projects %}
+    <li class="project">
+      <div class="project__head">
+        <h3 class="project__name">
+          {% if project.url %}<a href="{{ project.url }}">{{ project.name }}</a>{% else %}{{ project.name }}{% endif %}
+        </h3>
+        {% if project.role %}<span class="project__role">{{ project.role }}</span>{% endif %}
+      </div>
+
+      <p class="project__description">{{ project.description }}</p>
+
+      {% if project.links %}
+        <ul class="project__links">
+          {% for link in project.links %}
+            <li><a class="chip" href="{{ link.url }}">{% if link.icon %}<i class="{{ link.icon }}" aria-hidden="true"></i>{% endif %}{{ link.label }}</a></li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>

@@ -1,24 +1,18 @@
 ---
-layout: archive
+layout: default
 ---
 {%- assign locale = page.locale | default: layout.locale | default: site.locale %}
 
-{{ content }}
-
 {% comment %}
-The homepage is a personal profile; keep the theme's post listing hidden.
-<h3 class="archive__subtitle">{{ site.data.ui-text[locale].recent_posts | default: "Recent Posts" }}</h3>
-
-{% if paginator %}
-  {% assign posts = paginator.posts %}
-{% else %}
-  {% assign posts = site.posts %}
-{% endif %}
-
-{% assign entries_layout = page.entries_layout | default: 'list' %}
-<div class="entries-{{ entries_layout }}">
-  {% include documents-collection.html locale=locale entries=posts type=entries_layout %}
-</div>
-
-{% include paginator.html locale=locale %}
+The homepage is a single-page personal profile, not a post listing. It renders
+its own section headings, so the archive layout's page title is deliberately
+not used here.
 {% endcomment %}
+
+<div id="main" role="main">
+  {% include sidebar.html locale=locale %}
+
+  <div class="archive home">
+    {{ content }}
+  </div>
+</div>

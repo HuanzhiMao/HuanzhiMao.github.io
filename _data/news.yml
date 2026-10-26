@@ -1,0 +1,49 @@
+# News shown in the "News" section of the homepage, newest first.
+#
+# Fields: date (short display string), body (may contain inline HTML).
+# Keep this to roughly the ten most recent items; drop the tail as you add.
+
+- date: "Jul 2026"
+  body: >-
+    <a href="https://icml.cc/virtual/2026/poster/61489">BFCL Audio</a>, our
+    evaluation for audio-native function calling, is at ICML 2026.
+
+- date: "Jul 2026"
+  body: >-
+    <a href="https://icml.cc/virtual/2026/poster/61834">Characterizing Agents in
+    Production</a> is an oral at ICML 2026.
+
+- date: "Dec 2025"
+  body: >-
+    Gave a spotlight talk on MFCL Vision at the
+    <a href="https://neurips.cc/virtual/2025/129836">NeurIPS 2025 NORA workshop</a>.
+
+- date: "Aug 2025"
+  body: >-
+    Released <a href="https://www.salesforce.com/blog/bfcl-audio-benchmark/">BFCL
+    Audio</a> with Salesforce AI Research.
+
+- date: "Jul 2025"
+  body: >-
+    <b>BFCL V4</b> is out, extending the leaderboard to agentic evaluation:
+    <a href="https://gorilla.cs.berkeley.edu/blogs/15_bfcl_v4_web_search.html">web search</a>,
+    <a href="https://gorilla.cs.berkeley.edu/blogs/16_bfcl_v4_memory.html">memory management</a>, and
+    <a href="https://gorilla.cs.berkeley.edu/blogs/17_bfcl_v4_prompt_variation.html">format sensitivity</a>.
+
+- date: "Jul 2025"
+  body: >-
+    The <a href="https://proceedings.mlr.press/v267/patil25a.html">BFCL paper</a>
+    appeared at ICML 2025.
+
+- date: "Jun 2025"
+  body: "Started a summer internship at Salesforce AI Research."
+
+- date: "Sep 2024"
+  body: >-
+    <a href="https://gorilla.cs.berkeley.edu/blogs/13_bfcl_v3_multi_turn.html">BFCL V3</a>
+    adds multi-turn, multi-step, state-based evaluation.
+
+- date: "Aug 2024"
+  body: >-
+    <a href="https://gorilla.cs.berkeley.edu/blogs/12_bfcl_v2_live.html">BFCL V2 Live</a>
+    replaces synthetic prompts with user-contributed real-world data.

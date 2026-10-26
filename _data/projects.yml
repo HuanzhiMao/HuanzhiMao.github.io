@@ -1,0 +1,46 @@
+# Projects shown in the "Projects" section of the homepage.
+#
+# Fields: name, role (optional), description, url (optional), links (optional).
+# Icons are Font Awesome 6 class strings.
+
+- name: "Berkeley Function Calling Leaderboard (BFCL)"
+  role: "Project lead"
+  url: "https://gorilla.cs.berkeley.edu/leaderboard.html"
+  description: >-
+    The de facto benchmark for evaluating function calling in language models.
+    BFCL has grown from AST-based evaluation of single-turn calls (v1) through
+    user-contributed live data (v2) and multi-turn stateful execution (v3) to
+    agentic evaluation of web search, memory management, and format
+    sensitivity (v4). I run the releases, dataset, evaluation harness, and
+    model onboarding.
+  links:
+    - label: "Leaderboard"
+      icon: "fas fa-trophy"
+      url: "https://gorilla.cs.berkeley.edu/leaderboard.html"
+    - label: "Code"
+      icon: "fab fa-github"
+      url: "https://github.com/ShishirPatil/gorilla/tree/main/berkeley-function-call-leaderboard"
+    - label: "Dataset"
+      icon: "fas fa-database"
+      url: "https://huggingface.co/datasets/gorilla-llm/Berkeley-Function-Calling-Leaderboard"
+    - label: "pip install bfcl-eval"
+      icon: "fas fa-cube"
+      url: "https://pypi.org/project/bfcl-eval/"
+    - label: "Blog posts"
+      icon: "fas fa-pen-nib"
+      url: "https://gorilla.cs.berkeley.edu/blog.html"
+
+- name: "Gorilla"
+  role: "Top contributor"
+  url: "https://github.com/ShishirPatil/gorilla"
+  description: >-
+    The Sky Computing Lab's open-source project for teaching and evaluating
+    language models on API and tool calls — the original Gorilla model and
+    APIBench, OpenFunctions, GoEx, RAFT, the API Zoo, and BFCL. 13k+ stars.
+  links:
+    - label: "Code"
+      icon: "fab fa-github"
+      url: "https://github.com/ShishirPatil/gorilla"
+    - label: "Website"
+      icon: "fas fa-link"
+      url: "https://gorilla.cs.berkeley.edu/"

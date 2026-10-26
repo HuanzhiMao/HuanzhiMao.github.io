@@ -1,0 +1,429 @@
+/* ==========================================================================
+   Site customizations
+
+   Imported after the theme. Everything here styles the single-page profile
+   on the homepage: the intro header, the section rhythm, and the news,
+   publication, and project lists.
+   ========================================================================== */
+
+/*
+   Global refinements
+   ========================================================================== */
+
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* The theme dims the author sidebar until hover, which reads as an
+   unfinished element on a profile page. */
+.sidebar {
+  @include breakpoint($large) {
+    opacity: 1;
+  }
+}
+
+.author__avatar img {
+  border-radius: 6px;
+}
+
+.author__name {
+  margin-bottom: 0.25em;
+  font-size: $type-size-4;
+  line-height: 1.25;
+}
+
+.author__bio {
+  margin-top: 0;
+  color: $muted-text-color;
+}
+
+.author__urls {
+  a {
+    color: $text-color;
+
+    &:hover {
+      color: $link-color;
+      text-decoration: none;
+
+      .label {
+        text-decoration: underline;
+      }
+    }
+  }
+}
+
+.page__footer {
+  font-size: $type-size-6;
+}
+
+/*
+   Masthead
+   ========================================================================== */
+
+.masthead {
+  border-bottom: 1px solid $border-color;
+}
+
+.site-title {
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.greedy-nav a.active {
+  color: $link-color;
+}
+
+/*
+   Homepage layout
+   ========================================================================== */
+
+/* The theme reserves room on the trailing side for an optional table-of-contents
+   sidebar. This page has none, so that space is reclaimed and the column is
+   capped at a readable measure instead. */
+.archive.home {
+  @include breakpoint($large) {
+    padding-inline-end: 0;
+  }
+
+  @include breakpoint($x-large) {
+    padding-inline-end: 0;
+  }
+}
+
+.home {
+  max-width: 46em;
+
+  /* Prose wants a shorter measure than the news and publication lists. */
+  .intro p,
+  .beyond p {
+    max-width: 38em;
+  }
+
+  [id] {
+    scroll-margin-top: 1.5em;
+  }
+}
+
+/* Intro ------------------------------------------------------------------ */
+
+.intro {
+  margin-bottom: 2.5em;
+
+  &__name {
+    margin: 0 0 0.15em;
+    font-size: $type-size-2;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  &__role {
+    margin: 0 0 1.25em;
+    color: $muted-text-color;
+    font-size: $type-size-4;
+    line-height: 1.4;
+
+    a {
+      color: inherit;
+      text-decoration: underline;
+      text-decoration-color: rgba($primary-color, 0.3);
+      text-underline-offset: 2px;
+
+      &:hover {
+        color: $link-color;
+      }
+    }
+  }
+
+  p {
+    font-size: $type-size-5;
+    line-height: 1.7;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+/* Sections --------------------------------------------------------------- */
+
+.section {
+  margin-top: 2.75em;
+
+  &__title {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 1em;
+    margin: 0 0 1em;
+    padding-bottom: 0.4em;
+    border-bottom: 2px solid $primary-color;
+    font-size: $type-size-4;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+  }
+
+  &__title-link {
+    flex: none;
+    font-size: $type-size-6;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+    text-transform: none;
+  }
+
+  > p {
+    line-height: 1.7;
+  }
+}
+
+/*
+   News
+   ========================================================================== */
+
+.news {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &__item {
+    display: grid;
+    grid-template-columns: 6.5em 1fr;
+    gap: 0 1em;
+    padding: 0.45em 0;
+    font-size: $type-size-5;
+    line-height: 1.6;
+
+    @include breakpoint(max-width $small) {
+      grid-template-columns: 1fr;
+      gap: 0.1em;
+    }
+
+    + .news__item {
+      border-top: 1px solid $border-color;
+    }
+  }
+
+  &__date {
+    color: $muted-text-color;
+    font-size: $type-size-6;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    white-space: nowrap;
+
+    @include breakpoint($small) {
+      padding-top: 0.25em;
+    }
+  }
+}
+
+/*
+   Publications
+   ========================================================================== */
+
+.pubs {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: pub;
+
+  &__legend {
+    margin: 0 0 0.75em;
+    color: $muted-text-color;
+    font-size: $type-size-6;
+  }
+}
+
+.pub {
+  padding: 1.1em 0;
+  font-size: $type-size-5;
+
+  + .pub {
+    border-top: 1px solid $border-color;
+  }
+
+  &:first-child {
+    padding-top: 0.2em;
+  }
+
+  &__title {
+    margin: 0 0 0.3em;
+    font-size: $type-size-5;
+    font-weight: 650;
+    line-height: 1.4;
+
+    a {
+      color: $text-color;
+
+      &:hover {
+        color: $link-color;
+      }
+    }
+  }
+
+  &__authors {
+    margin: 0 0 0.35em;
+    color: $muted-text-color;
+    font-size: 0.95em;
+    line-height: 1.5;
+  }
+
+  &__me {
+    color: $text-color;
+    font-weight: 650;
+  }
+
+  &__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.45em;
+    margin-bottom: 0.55em;
+  }
+
+  &__venue {
+    display: inline-block;
+    padding: 0.15em 0.55em;
+    border-radius: 3px;
+    background-color: rgba($primary-color, 0.08);
+    color: $primary-color;
+    font-size: $type-size-6;
+    font-weight: 650;
+    letter-spacing: 0.02em;
+  }
+
+  &__note {
+    color: $muted-text-color;
+    font-size: $type-size-6;
+    font-style: italic;
+  }
+
+  &__blurb {
+    margin: 0 0 0.55em;
+    color: $muted-text-color;
+    font-size: 0.95em;
+    line-height: 1.6;
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+}
+
+/* Small pill links shared by publications and projects. */
+.chip {
+  display: inline-block;
+  padding: 0.16em 0.6em;
+  border: 1px solid $border-color;
+  border-radius: 3px;
+  color: $muted-text-color;
+  font-size: $type-size-6;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease,
+    background-color 0.15s ease;
+
+  &:hover {
+    border-color: $link-color;
+    background-color: rgba($link-color, 0.05);
+    color: $link-color;
+    text-decoration: none;
+  }
+
+  i {
+    margin-inline-end: 0.35em;
+    font-size: 0.9em;
+  }
+}
+
+/*
+   Projects
+   ========================================================================== */
+
+.projects {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.project {
+  padding: 1.15em 0;
+  font-size: $type-size-5;
+
+  + .project {
+    border-top: 1px solid $border-color;
+  }
+
+  &:first-child {
+    padding-top: 0.2em;
+  }
+
+  &__head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.5em;
+    margin-bottom: 0.3em;
+  }
+
+  &__name {
+    margin: 0;
+    font-size: $type-size-4;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    line-height: 1.3;
+
+    a {
+      color: $text-color;
+
+      &:hover {
+        color: $link-color;
+      }
+    }
+  }
+
+  &__role {
+    color: $primary-color;
+    font-size: $type-size-6;
+    font-weight: 650;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+
+  &__description {
+    margin: 0 0 0.6em;
+    line-height: 1.65;
+  }
+
+  &__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4em;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+}
+
+/*
+   Beyond research
+   ========================================================================== */
+
+.beyond {
+  p {
+    line-height: 1.7;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}

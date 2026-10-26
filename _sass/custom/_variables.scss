@@ -1,0 +1,37 @@
+/* ==========================================================================
+   Theme variable overrides
+
+   Imported before the theme so these win over its `!default` values.
+   ========================================================================== */
+
+/* Typography ------------------------------------------------------------- */
+
+$sans-serif: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", "Roboto",
+  "Helvetica Neue", Arial, sans-serif !default;
+$serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif !default;
+
+// The theme ramps the root font size up to 1.375x on wide screens, which lands
+// around 23px. That is larger than an academic page wants, so the ramp is
+// flattened to top out at a conventional 18px.
+$doc-font-size: 16px !default;
+$doc-font-size-medium: 17px !default;
+$doc-font-size-large: 18px !default;
+$doc-font-size-x-large: 18px !default;
+
+/* Color ------------------------------------------------------------------ */
+
+// Berkeley Blue, used for the masthead, section rules, and accents.
+$primary-color: #003262 !default;
+
+$text-color: #22262a !default;
+$muted-text-color: #5c646c !default;
+$border-color: #e3e6e9 !default;
+
+$link-color: #0b57a4 !default;
+$link-color-hover: #063f7a !default;
+$link-color-visited: $link-color !default;
+
+$masthead-link-color: $primary-color !default;
+$masthead-link-color-hover: #0b57a4 !default;
+
+$footer-background-color: #f7f8f9 !default;

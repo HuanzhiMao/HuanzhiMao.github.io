@@ -4,21 +4,64 @@ author_profile: true
 permalink: /
 ---
 
-<h1>About Me</h1>
-<p>
-Hi there! 👋 Thanks for dropping by.<br><br>
+<section id="about" class="intro">
+  <h1 class="intro__name">Huanzhi (Hans) Mao</h1>
+  <p class="intro__role">
+    Ph.D. student, <a href="https://sky.cs.berkeley.edu/">Sky Computing Lab</a>, UC Berkeley<br>
+    Advised by <a href="https://people.eecs.berkeley.edu/~jegonzal/">Joseph E. Gonzalez</a>
+    and <a href="https://people.eecs.berkeley.edu/~istoica/">Ion Stoica</a>
+  </p>
 
-I am a first-year Ph.D. student in the <a href="https://sky.cs.berkeley.edu/">Sky Computing Lab</a> at UC Berkeley, advised by Professors Joseph Gonzalez and Ion Stoica. My current research focuses on LLM agents, especially their tool-use abilities.<br><br>
+  <p>
+    I work on LLM agents, with a focus on tool use: how to measure what agents can
+    actually do, and what it takes to make them reliable enough to hand real tools.
+  </p>
 
-I lead the <a href="https://gorilla.cs.berkeley.edu/leaderboard.html">Berkeley Function-Calling Leaderboard (BFCL)</a> project, which has become the de facto benchmark for function calling. Check out our blog posts (<a href="https://gorilla.cs.berkeley.edu/blogs/8_berkeley_function_calling_leaderboard.html">BFCL v1</a>, <a href="https://gorilla.cs.berkeley.edu/blogs/12_bfcl_v2_live.html">BFCL v2</a>, <a href="https://gorilla.cs.berkeley.edu/blogs/13_bfcl_v3_multi_turn.html">BFCL v3</a>) and explore the <a href="https://github.com/ShishirPatil/gorilla">codebase</a>—it has already earned 12 k+ stars!<br><br>
+  <p>
+    I lead the <a href="https://gorilla.cs.berkeley.edu/leaderboard.html">Berkeley
+    Function Calling Leaderboard</a> (BFCL), the de facto benchmark for evaluating
+    function calling in language models. It began as an AST-based evaluation of
+    single-turn calls and now spans multi-turn stateful execution and agentic
+    settings — web search, memory management, and format sensitivity. BFCL is
+    developed in the open as part of the
+    <a href="https://github.com/ShishirPatil/gorilla">Gorilla</a> project (13k+ stars)
+    and ships as the <a href="https://pypi.org/project/bfcl-eval/">bfcl-eval</a> package.
+  </p>
 
-Prior to my Ph.D., I completed my undergraduate studies at UC Berkeley, majoring in Computer Science (Honors Program) and Data Science. You can find my coursework <a href="https://huanzhimao.github.io/coursework">here</a>. I have been fortunate to explore a wide range of domains in computer science and conducted research in computer vision, autonomous driving, and adversarial machine learning before discovering my passion for machine-learning systems.<br><br>
+  <p>
+    I spent the summer of 2025 at Salesforce AI Research, where I built BFCL Audio,
+    an evaluation for audio-native function calling. Before the Ph.D. I studied
+    Computer Science (Honors) and Data Science at Berkeley, and served seven semesters
+    as Head TA for CS 61A, <i>Structure and Interpretation of Computer Programs</i>.
+  </p>
+</section>
 
-Teaching is another cornerstone of my educational journey. I served as the Head TA (Content & Infrastructure) for CS 61A, <i>Structure and Interpretation of Computer Programs</i>, for seven semesters—an absolutely amazing experience that let me help students learn and grow. I was also on the course staff for Data 100, <i>Principles and Techniques of Data Science</i>, for two semesters.<br><br>
+<section id="news" class="section">
+  <h2 class="section__title">News</h2>
+  {% include home/news.html %}
+</section>
 
-Outside academia, I have worked in fast-paced SaaS start-ups. As a founding software engineer at Markit.AI, I developed image-saliency detection tools for pre-launch analytics as part of the SkyDeck Pad-13 Program.<br><br>
+<section id="publications" class="section">
+  <h2 class="section__title">
+    Publications
+    <a class="section__title-link" href="https://scholar.google.com/citations?user=A71cD1kAAAAJ">Google Scholar &rarr;</a>
+  </h2>
+  {% include home/publications.html %}
+</section>
 
-Beyond work, I enjoy sailing, hiking, playing board games, and all sorts of outdoor adventures. I was the national champion in the Chinese Yachting Association Youth Sailing League in 2017.<br><br>
+<section id="projects" class="section">
+  <h2 class="section__title">Projects</h2>
+  {% include home/projects.html %}
+</section>
 
-If you share any of these interests or simply want to chat, don’t hesitate to connect—my calendar is always up to date! :D
-</p>
+<section id="beyond" class="section beyond">
+  <h2 class="section__title">Beyond Research</h2>
+  <p>
+    I sail, hike, and play more board games than I can justify. In 2017 I was the
+    national champion in the Chinese Yachting Association Youth Sailing League.
+  </p>
+  <p>
+    If any of this overlaps with what you are working on, I would be glad to hear
+    from you — email is the fastest way to reach me.
+  </p>
+</section>

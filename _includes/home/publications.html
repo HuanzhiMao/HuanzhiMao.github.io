@@ -1,0 +1,37 @@
+{% comment %}
+  Publication list. Entries come from _data/publications.yml, newest first.
+  The site author's name is emphasized within each author list.
+{% endcomment %}
+{% assign me = site.author_highlight | default: "Huanzhi Mao" %}
+{% capture me_html %}<span class="pub__me">{{ me }}</span>{% endcapture %}
+
+<p class="pubs__legend">* Equal contribution unless otherwise noted.</p>
+
+<ol class="pubs">
+  {% for pub in site.data.publications %}
+    <li class="pub">
+      <h3 class="pub__title">
+        {% if pub.url %}<a href="{{ pub.url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}
+      </h3>
+
+      <p class="pub__authors">
+        {{ pub.authors | replace: me, me_html }}
+      </p>
+
+      <p class="pub__meta">
+        <span class="pub__venue">{{ pub.venue }}</span>
+        {% if pub.note %}<span class="pub__note">{{ pub.note }}</span>{% endif %}
+      </p>
+
+      {% if pub.blurb %}<p class="pub__blurb">{{ pub.blurb }}</p>{% endif %}
+
+      {% if pub.links %}
+        <ul class="pub__links">
+          {% for link in pub.links %}
+            <li><a class="chip" href="{{ link.url }}">{% if link.icon %}<i class="{{ link.icon }}" aria-hidden="true"></i>{% endif %}{{ link.label }}</a></li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ol>

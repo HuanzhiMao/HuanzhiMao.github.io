@@ -5,5 +5,7 @@ search: false
 
 @charset "utf-8";
 
+@import "custom/variables"; // overrides of the theme's !default variables
 @import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}"; // skin
 @import "minimal-mistakes"; // main partials
+@import "custom/site"; // site-specific components

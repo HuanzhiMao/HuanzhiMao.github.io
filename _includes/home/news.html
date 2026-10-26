@@ -1,0 +1,15 @@
+{% comment %}
+  News / updates feed. Entries come from _data/news.yml, newest first.
+  Set `limit` on the include to show only the most recent few.
+{% endcomment %}
+{% assign items = site.data.news %}
+{% if include.limit %}{% assign items = items | slice: 0, include.limit %}{% endif %}
+
+<ul class="news">
+  {% for item in items %}
+    <li class="news__item">
+      <span class="news__date">{{ item.date }}</span>
+      <span class="news__body">{{ item.body }}</span>
+    </li>
+  {% endfor %}
+</ul>
