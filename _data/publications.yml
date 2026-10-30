@@ -6,6 +6,15 @@
 # in _config.yml. Preserve equal-contribution asterisks from the paper.
 # Long author lists use "et al." while keeping the site author's name visible.
 
+- title: "CodeWalk: Generating Coding Benchmarks by Walking a Problem Graph"
+  authors: "Jiaxin Fang, Runyuan He, Arnav Gupta, Sahil Kumawat, Huanzhi Mao, Alvin Cheung"
+  venue: "arXiv preprint"
+  url: "https://arxiv.org/abs/2610.15345"
+  blurb: "Generates coding benchmarks by programmatically composing verified problems, without language-model generation or validation."
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2610.15345"
+
 - title: "EasyPPO: Stabilizing the Critic Is Key"
   authors: "Xuanyi Zhou*, Qiuyang Mang*, Huanzhi Mao*, Dacheng Li, Wenhao Chai, Mayank Mishra, Yichuan Wang, Karthik Narasimhan, Alvin Cheung, Joseph E. Gonzalez"
   venue: "arXiv preprint"
@@ -20,13 +29,46 @@
       icon: "fab fa-github"
       url: "https://github.com/EasyPPO/EasyPPO"
 
+- title: "SlackBench: Benchmarking Agents on Collaborative Projects Grounded in Real Code Repositories"
+  authors: "Mingxuan Li*, Huanzhi Mao*, Ruitao Zheng, Jarod Stanbury James, Yunze Li, Natanya Anderson, Joseph E. Gonzalez, Alexandros G. Dimakis"
+  venue: "NeurIPS 2026"
+  note: "Evaluations & Datasets Track"
+  url: "https://neurips.cc/virtual/2026/poster/139475"
+  links:
+    - label: "NeurIPS"
+      url: "https://neurips.cc/virtual/2026/poster/139475"
+
+- title: "I-PTC: Interactive Programmatic Tool Calling for Stateful Tool-Augmented Agents"
+  authors: "Huanzhi Mao, Chengkun Cao, Shuo Yuan, Joseph E. Gonzalez"
+  venue: "NeurIPS 2026"
+  url: "https://neurips.cc/virtual/2026/poster/153721"
+  links:
+    - label: "NeurIPS"
+      url: "https://neurips.cc/virtual/2026/poster/153721"
+
+- title: "FrontierSmith: Synthesizing Open-Ended Coding Problems at Scale"
+  authors: "Runyuan He*, Qiuyang Mang*, Shang Zhou, Kaiyuan Liu, Hanchen Li, Huanzhi Mao, Qizheng Zhang, Zerui Li, et al."
+  venue: "NeurIPS 2026"
+  note: "Spotlight"
+  url: "https://arxiv.org/abs/2605.14445"
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2605.14445"
+    - label: "NeurIPS"
+      url: "https://neurips.cc/virtual/2026/poster/151843"
+    - label: "Code"
+      icon: "fab fa-github"
+      url: "https://github.com/FrontierCS/FrontierSmith"
+
 - title: "BFCL Audio: An Audio Function Calling Evaluation for Large Language Models"
   authors: "Huanzhi Mao, Aditya Ghai, Imra Dawoodani, Tony Ginart, Shishir G. Patil, John Emmons, Joseph E. Gonzalez"
   venue: "ICML 2026"
-  url: "https://icml.cc/virtual/2026/poster/61489"
+  url: "https://proceedings.mlr.press/v306/mao26b.html"
   blurb: "Extends BFCL to spoken input with 6.2K expert-verified audio tool-use tasks, covering both pipelined ASR-to-LLM and end-to-end audio-in settings under controlled acoustic perturbations."
   links:
     - label: "Paper"
+      url: "https://proceedings.mlr.press/v306/mao26b.html"
+    - label: "OpenReview"
       url: "https://openreview.net/forum?id=pgwHOpKkOp"
     - label: "ICML"
       url: "https://icml.cc/virtual/2026/poster/61489"
@@ -59,8 +101,10 @@
 - title: "FrontierCS: Evolving Challenges for Evolving Intelligence"
   authors: "Qiuyang Mang*, Wenhao Chai*, Zhifei Li*, Huanzhi Mao*, Shang Zhou*, Alexander Du*, Hanchen Li*, Shu Liu*, et al."
   venue: "ICML 2026"
-  url: "https://arxiv.org/abs/2512.15699"
+  url: "https://proceedings.mlr.press/v306/mang26a.html"
   links:
+    - label: "Paper"
+      url: "https://proceedings.mlr.press/v306/mang26a.html"
     - label: "arXiv"
       url: "https://arxiv.org/abs/2512.15699"
     - label: "ICML"
@@ -93,8 +137,10 @@
   authors: "Yuanli Wang, Yaoyao Qian, Yue Zhang, Hanhan Zhou, Jindan Huang, Tianfu Fu, Qiuyang Mang, Huanzhi Mao, Wenhao Chai, Wendong Fan, Liqiang Jing"
   venue: "EMNLP 2026"
   note: "Findings"
-  url: "https://arxiv.org/abs/2606.05238"
+  url: "https://aclanthology.org/2026.findings-emnlp.707/"
   links:
+    - label: "Paper"
+      url: "https://aclanthology.org/2026.findings-emnlp.707/"
     - label: "arXiv"
       url: "https://arxiv.org/abs/2606.05238"
     - label: "Code"
@@ -136,17 +182,6 @@
   links:
     - label: "arXiv"
       url: "https://arxiv.org/abs/2605.15177"
-
-- title: "FrontierSmith: Synthesizing Open-Ended Coding Problems at Scale"
-  authors: "Runyuan He*, Qiuyang Mang*, Shang Zhou, Kaiyuan Liu, Hanchen Li, Huanzhi Mao, Qizheng Zhang, Zerui Li, et al."
-  venue: "arXiv preprint"
-  url: "https://arxiv.org/abs/2605.14445"
-  links:
-    - label: "arXiv"
-      url: "https://arxiv.org/abs/2605.14445"
-    - label: "Code"
-      icon: "fab fa-github"
-      url: "https://github.com/FrontierCS/FrontierSmith"
 
 - title: "The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models"
   authors: "Shishir G. Patil, Huanzhi Mao, Fanjia Yan, Charlie Cheng-Jie Ji, Vishnu Suresh, Ion Stoica, Joseph E. Gonzalez"
