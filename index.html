@@ -1,39 +1,45 @@
 ---
 layout: home
-author_profile: true
 permalink: /
 ---
 
 <section id="about" class="intro">
-  <h1 class="intro__name">Huanzhi (Hans) Mao</h1>
-  <p class="intro__role">
-    Ph.D. student, <a href="https://sky.cs.berkeley.edu/">Sky Computing Lab</a>, UC Berkeley<br>
-    Advised by <a href="https://people.eecs.berkeley.edu/~jegonzal/">Joseph E. Gonzalez</a>
-    and <a href="https://people.eecs.berkeley.edu/~alexdimakis/">Alexandros G. Dimakis</a>
-  </p>
+  <header class="intro__head">
+    <h1 class="intro__name">Huanzhi (Hans) Mao <span class="intro__name-zh" lang="zh-Hans">冒峘志</span></h1>
+    <p class="intro__role">
+      Ph.D. student, <a href="https://sky.cs.berkeley.edu/">Sky Computing Lab</a>, UC Berkeley<br>
+      Advised by <a href="https://people.eecs.berkeley.edu/~jegonzal/">Joseph E. Gonzalez</a>
+      and <a href="https://people.eecs.berkeley.edu/~alexdimakis/">Alexandros G. Dimakis</a>
+    </p>
+    {% include home/links.html %}
+  </header>
 
-  <p>
-    I work on LLM agents, with a focus on tool use: how to measure what agents can
-    actually do, and what it takes to make them reliable enough to hand real tools.
-  </p>
+  <img class="intro__photo" src="{{ site.author.avatar | relative_url }}" alt="Portrait of Huanzhi (Hans) Mao" width="600" height="600">
 
-  <p>
-    I lead the <a href="https://gorilla.cs.berkeley.edu/leaderboard.html">Berkeley
-    Function Calling Leaderboard</a> (BFCL), the de facto benchmark for evaluating
-    function calling in language models. It began as an AST-based evaluation of
-    single-turn calls and now spans multi-turn stateful execution and agentic
-    settings — web search, memory management, and format sensitivity. BFCL is
-    developed in the open as part of the
-    <a href="https://github.com/ShishirPatil/gorilla">Gorilla</a> project (13k+ stars)
-    and ships as the <a href="https://pypi.org/project/bfcl-eval/">bfcl-eval</a> package.
-  </p>
+  <div class="intro__body">
+    <p>
+      I work on LLM agents, with a focus on tool use: how to measure what agents can
+      actually do, and what it takes to make them reliable enough to hand real tools.
+    </p>
 
-  <p>
-    I spent the summer of 2025 at Salesforce AI Research, where I built BFCL Audio,
-    an evaluation for audio-native function calling. Before the Ph.D. I studied
-    Computer Science (Honors) and Data Science at Berkeley, and served seven semesters
-    as Head TA for CS 61A, <i>Structure and Interpretation of Computer Programs</i>.
-  </p>
+    <p>
+      I lead the <a href="https://gorilla.cs.berkeley.edu/leaderboard.html">Berkeley
+      Function Calling Leaderboard</a> (BFCL), the de facto benchmark for evaluating
+      function calling in language models. It began as an AST-based evaluation of
+      single-turn calls and now spans multi-turn stateful execution and agentic
+      settings — web search, memory management, and format sensitivity. BFCL is
+      developed in the open as part of the
+      <a href="https://github.com/ShishirPatil/gorilla">Gorilla</a> project (13k+ stars)
+      and ships as the <a href="https://pypi.org/project/bfcl-eval/">bfcl-eval</a> package.
+    </p>
+
+    <p>
+      I spent the summer of 2025 at Salesforce AI Research, where I built BFCL Audio,
+      an evaluation for audio-native function calling. Before the Ph.D. I studied
+      Computer Science (Honors) and Data Science at Berkeley, and served seven semesters
+      as Head TA for CS 61A, <i>Structure and Interpretation of Computer Programs</i>.
+    </p>
+  </div>
 </section>
 
 <section id="news" class="section">
@@ -68,6 +74,6 @@ permalink: /
   </p>
   <p>
     If any of this overlaps with what you are working on, I would be glad to hear
-    from you — email is the fastest way to reach me.
+    from you — <a href="mailto:huanzhimao@berkeley.edu">email</a> is the fastest way to reach me.
   </p>
 </section>

@@ -1,7 +1,11 @@
 # Publications shown in two groups on the homepage, plus retained technical writing.
 #
 # Fields: title, authors, venue, note (optional), year, url (optional),
-# blurb (optional one-line highlight), links (optional), group (optional).
+# image (optional), blurb (optional one-line highlight), links (optional),
+# group (optional).
+# image is a thumbnail in assets/images/pubs/: the paper's teaser figure as
+# WebP, white margins trimmed, at most 1200px wide. Any aspect ratio works; the
+# page scales it to fit its frame. Entries without one show a title card instead.
 # Use group: selected for Selected Publications. Entries without a group appear
 # under Other Publications. Entries with group: writing are omitted from the homepage.
 # Each group follows this file's order. Curate selected papers manually; keep
@@ -14,6 +18,7 @@
   authors: "Jiaxin Fang, Runyuan He, Arnav Gupta, Sahil Kumawat, Huanzhi Mao, Alvin Cheung"
   venue: "arXiv preprint"
   url: "https://arxiv.org/abs/2610.15345"
+  image: "/assets/images/pubs/codewalk.webp"
   blurb: "Generates coding benchmarks by programmatically composing verified problems, without language-model generation or validation."
   links:
     - label: "arXiv"
@@ -24,6 +29,7 @@
   authors: "Xuanyi Zhou*, Qiuyang Mang*, Huanzhi Mao*, Dacheng Li, Wenhao Chai, Mayank Mishra, Yichuan Wang, Karthik Narasimhan, Alvin Cheung, Joseph E. Gonzalez"
   venue: "arXiv preprint"
   url: "https://arxiv.org/abs/2609.36802"
+  image: "/assets/images/pubs/easyppo.webp"
   blurb: "Stabilizes PPO for LLM reinforcement learning through actor-only overlong filtering, noise-normalized critic regression, and smaller critic mini-batches."
   links:
     - label: "arXiv"
@@ -58,6 +64,7 @@
   venue: "NeurIPS 2026"
   note: "Spotlight"
   url: "https://arxiv.org/abs/2605.14445"
+  image: "/assets/images/pubs/frontiersmith.webp"
   links:
     - label: "arXiv"
       url: "https://arxiv.org/abs/2605.14445"
@@ -72,6 +79,7 @@
   authors: "Huanzhi Mao, Aditya Ghai, Imra Dawoodani, Tony Ginart, Shishir G. Patil, John Emmons, Joseph E. Gonzalez"
   venue: "ICML 2026"
   url: "https://proceedings.mlr.press/v306/mao26b.html"
+  image: "/assets/images/pubs/bfcl-audio.webp"
   blurb: "Extends BFCL to spoken input with 6.2K expert-verified audio tool-use tasks, covering both pipelined ASR-to-LLM and end-to-end audio-in settings under controlled acoustic perturbations."
   links:
     - label: "Paper"
@@ -88,6 +96,7 @@
   venue: "EACL 2026"
   note: "Industry Track; * Project leads"
   url: "https://aclanthology.org/2026.eacl-industry.47/"
+  image: "/assets/images/pubs/assertion-conditioned-compliance.webp"
   blurb: "Measures how multi-turn tool-calling agents respond to misleading assertions from users and from tool outputs. I advised this work and co-led the project."
   links:
     - label: "Paper"
@@ -100,6 +109,7 @@
   venue: "ICML 2026"
   note: "Oral"
   url: "https://icml.cc/virtual/2026/poster/61834"
+  image: "/assets/images/pubs/agents-in-production.webp"
   links:
     - label: "ICML"
       url: "https://icml.cc/virtual/2026/poster/61834"
@@ -111,6 +121,7 @@
   authors: "Qiuyang Mang*, Wenhao Chai*, Zhifei Li*, Huanzhi Mao*, Shang Zhou*, Alexander Du*, Hanchen Li*, Shu Liu*, et al."
   venue: "ICML 2026"
   url: "https://proceedings.mlr.press/v306/mang26a.html"
+  image: "/assets/images/pubs/frontiercs.webp"
   links:
     - label: "Paper"
       url: "https://proceedings.mlr.press/v306/mang26a.html"
@@ -126,6 +137,7 @@
   authors: "Shang Zhou*, Zihan Zheng*, Kaiyuan Liu*, Zeyu Shen*, Zerui Cheng*, Zexing Chen, Hansen He, Jianzhu Yao, Huanzhi Mao, Qiuyang Mang, et al."
   venue: "ICLR 2026"
   url: "https://openreview.net/forum?id=F96nsbbhXC"
+  image: "/assets/images/pubs/autocode.webp"
   links:
     - label: "Paper"
       url: "https://openreview.net/forum?id=F96nsbbhXC"
@@ -136,6 +148,7 @@
   authors: "Xuanyi Zhou*, Qiuyang Mang*, Shuo Yang, Haocheng Xi, Jintao Zhang, Huanzhi Mao, Joseph E. Gonzalez, Kurt Keutzer, Ion Stoica, Alvin Cheung"
   venue: "ECCV 2026"
   url: "https://doi.org/10.1007/978-3-032-37359-5_10"
+  image: "/assets/images/pubs/svg-ear.webp"
   links:
     - label: "Paper"
       url: "https://doi.org/10.1007/978-3-032-37359-5_10"
@@ -147,6 +160,7 @@
   venue: "EMNLP 2026"
   note: "Findings"
   url: "https://aclanthology.org/2026.findings-emnlp.707/"
+  image: "/assets/images/pubs/deploybench.webp"
   links:
     - label: "Paper"
       url: "https://aclanthology.org/2026.findings-emnlp.707/"
@@ -161,6 +175,7 @@
   venue: "ICLR 2026"
   note: "LLA Workshop"
   url: "https://arxiv.org/abs/2511.02230"
+  image: "/assets/images/pubs/continuum.webp"
   links:
     - label: "arXiv"
       url: "https://arxiv.org/abs/2511.02230"
@@ -179,6 +194,7 @@
   authors: "Guangyu Feng, Huanzhi Mao, Prabal Dutta, Joseph E. Gonzalez"
   venue: "arXiv preprint"
   url: "https://arxiv.org/abs/2605.15077"
+  image: "/assets/images/pubs/async-function-calling.webp"
   blurb: "An execution-layer framework that overlaps model decoding with tool execution by reasoning over symbolic futures, with no fine-tuning and no change to the function-calling protocol."
   links:
     - label: "arXiv"
@@ -188,6 +204,7 @@
   authors: "Shang Zhou, Wenhao Chai, Kaiyuan Liu, Huanzhi Mao, Qiuyang Mang, Jingbo Shang"
   venue: "arXiv preprint"
   url: "https://arxiv.org/abs/2605.15177"
+  image: "/assets/images/pubs/opendeepthink.webp"
   links:
     - label: "arXiv"
       url: "https://arxiv.org/abs/2605.15177"
@@ -197,6 +214,7 @@
   authors: "Shishir G. Patil, Huanzhi Mao, Fanjia Yan, Charlie Cheng-Jie Ji, Vishnu Suresh, Ion Stoica, Joseph E. Gonzalez"
   venue: "ICML 2025"
   url: "https://proceedings.mlr.press/v267/patil25a.html"
+  image: "/assets/images/pubs/bfcl.webp"
   blurb: "The benchmark I lead. Evaluates LLM function calling via scalable abstract-syntax-tree matching across single-turn, crowdsourced live, multi-turn, and stateful agentic settings."
   links:
     - label: "Paper"
@@ -239,6 +257,7 @@
   authors: "Alejandro Cuadron, Dacheng Li, Wenjie Ma, Xingyao Wang, Yichuan Wang, Siyuan Zhuang, Shu Liu, Luis Gaspar Schroeder, Tian Xia, Huanzhi Mao, Nicholas Thumiger, et al."
   venue: "arXiv preprint"
   url: "https://arxiv.org/abs/2502.08235"
+  image: "/assets/images/pubs/overthinking.webp"
   links:
     - label: "arXiv"
       url: "https://arxiv.org/abs/2502.08235"

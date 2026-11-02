@@ -20,7 +20,7 @@
         {% if student.url %}<a href="{{ student.url | escape }}">{{ student.name | escape }}</a>{% else %}{{ student.name | escape }}{% endif %}
       </span>
       {% if student.destination and student.graduation_expected != true %}
-        <span class="student__destination">&mdash; <span class="visually-hidden">Next: </span>{{ student.destination | escape }}</span>
+        <span class="student__destination"><span class="visually-hidden">Next: </span>{{ student.destination | escape }}</span>
       {% endif %}
     </li>
   {% endfor %}

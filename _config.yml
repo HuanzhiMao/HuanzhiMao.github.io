@@ -118,7 +118,7 @@ author:
   # email            : "huanzhimao@berkeley.edu"
   links:
     - label: "Email"
-      icon: "fas fa-fw fa-square-envelope"
+      icon: "fas fa-fw fa-envelope"
       url: "mailto:huanzhimao@berkeley.edu"
     - label: "Google Scholar"
       icon: "fas fa-fw fa-graduation-cap"
@@ -127,14 +127,11 @@ author:
       icon: "fab fa-fw fa-github"
       url: "https://github.com/HuanzhiMao"
     - label: "X"
-      icon: "fab fa-fw fa-square-x-twitter"
+      icon: "fab fa-fw fa-x-twitter"
       url: "https://x.com/HuanzhiMao"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/huanzhi-mao-82975a22a/"
-    - label: "Instagram"
-      icon: "fab fa-fw fa-instagram"
-      url: "https://www.instagram.com/huanzhi_mao/"
 
 # Site Footer
 footer:

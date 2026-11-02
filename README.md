@@ -42,7 +42,7 @@ mean editing YAML, not HTML:
 | Projects | `_data/projects.yml` |
 | Past students and their next steps | `_data/students.yml` |
 | About / Beyond research prose | `index.html` |
-| Name, bio line, social links | `_config.yml` (`author:`) |
+| Photo and social link pills | `_config.yml` (`author:` `avatar` and `links`) |
 | Section anchors in the header nav | `_data/navigation.yml` |
 
 Each publication's author string is rendered with the site author's name
@@ -56,6 +56,12 @@ preserves the order in `_data/publications.yml`; curate selected papers manually
 and keep other publications newest first.
 Other Publications is collapsed by default; visitors can expand its heading to
 view the full list.
+
+Each publication can have an `image`: the paper's teaser figure as a WebP in
+`assets/images/pubs/`, with white margins trimmed and at most 1200px wide. Any
+aspect ratio works. On wider screens its frame stretches to the height of the
+entry's text and the figure is scaled to fit; on phones the frame is 2:1.
+Entries without one show a title card with the paper's short name instead.
 
 Each past student has a `name` and optional `graduation_year` (undergraduate
 class year), `graduation_expected` (true for an expected graduation), `years`
@@ -75,12 +81,16 @@ in YAML comments; leave unconfirmed years, current roles, and next steps blank.
 
 ## Theme customizations to preserve when upgrading
 
-- `_layouts/home.html` — renders the single-page profile; no post listing and no
-  archive page title.
+- `_layouts/home.html` — renders the single-page profile; no post listing, no
+  archive page title, and no author sidebar (the photo and links are in the intro).
+- `_includes/head/custom.html` — loads Inter, Source Serif 4, and JetBrains Mono
+  from Google Fonts.
 - `_includes/footer.html` — no social links or feed; copyright uses the author's name.
-- `_includes/home/` — the news, publications, projects, and students section templates.
-- `_sass/custom/_variables.scss` — overrides the theme's `!default` variables.
-- `_sass/custom/_site.scss` — styles for the homepage sections.
+- `_includes/home/` — the social links, news, publications, projects, and students
+  section templates.
+- `_sass/custom/_variables.scss` — overrides the theme's `!default` variables and
+  defines the site's palette (Berkeley Blue, California Gold accents) and column width.
+- `_sass/custom/_site.scss` — styles for the masthead, homepage sections, and footer.
 - `assets/css/main.scss` — imports both custom partials around the theme.
 
 ## JavaScript

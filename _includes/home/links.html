@@ -1,0 +1,13 @@
+{% comment %}
+  Social and contact links shown under the intro. Entries come from
+  `author.links` in _config.yml. Icons are Font Awesome 6 class strings.
+{% endcomment %}
+<ul class="social">
+  {% for link in site.author.links %}
+    <li>
+      <a class="social__link" href="{{ link.url }}"{% unless link.url contains "mailto:" %} rel="me noopener"{% endunless %}>
+        {% if link.icon %}<i class="{{ link.icon }}" aria-hidden="true"></i>{% endif %}{{ link.label }}
+      </a>
+    </li>
+  {% endfor %}
+</ul>

@@ -1,7 +1,12 @@
 {% comment %}
   Selected publications and other publications; technical writing is omitted.
   Entries retain their order from _data/publications.yml within each group.
-  The site author's name is emphasized within each author list.
+  The site author's name is emphasized within each author list, and notes
+  mentioning an Oral or Spotlight are rendered as a highlighted tag, except
+  at workshops.
+  Selected publications render as cards; other publications as a compact list.
+  Each entry leads with its thumbnail (`image`), or a title card without one;
+  the thumbnail repeats the title link, so it is hidden from assistive tech.
 {% endcomment %}
 {% assign me = site.author_highlight | default: "Huanzhi Mao" %}
 {% capture me_html %}<span class="pub__me">{{ me }}</span>{% endcapture %}
@@ -31,31 +36,46 @@
 <section class="pubs-group" aria-labelledby="publications-{{ group }}">
   <h3 id="publications-{{ group }}" class="pubs-group__title">{{ group_title }}</h3>
   {% endif %}
-  <ol class="pubs">
+  <ol class="pubs pubs--{{ group }}">
   {% for pub in publications %}
     <li class="pub">
-      <h4 class="pub__title">
-        {% if pub.url %}<a href="{{ pub.url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}
-      </h4>
+      {% if pub.url %}<a class="pub__thumb" href="{{ pub.url }}" tabindex="-1" aria-hidden="true">{% else %}<div class="pub__thumb" aria-hidden="true">{% endif %}
+        {% if pub.image %}
+          <img src="{{ pub.image | relative_url }}" alt="" loading="lazy" decoding="async">
+        {% else %}
+          <span class="pub__thumb-title">{{ pub.title | split: ":" | first }}</span>
+        {% endif %}
+      {% if pub.url %}</a>{% else %}</div>{% endif %}
 
-      <p class="pub__authors">
-        {{ pub.authors | replace: me, me_html }}
-      </p>
+      <div class="pub__body">
+        <h4 class="pub__title">
+          {% if pub.url %}<a href="{{ pub.url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}
+        </h4>
 
-      <p class="pub__meta">
-        <span class="pub__venue">{{ pub.venue }}</span>
-        {% if pub.note %}<span class="pub__note">{{ pub.note }}</span>{% endif %}
-      </p>
+        <p class="pub__authors">
+          {{ pub.authors | replace: me, me_html }}
+        </p>
 
-      {% if pub.blurb %}<p class="pub__blurb">{{ pub.blurb }}</p>{% endif %}
+        <p class="pub__meta">
+          <span class="pub__venue">{{ pub.venue }}</span>
+          {% if pub.note %}
+            {% assign award = false %}
+            {% if pub.note contains "Oral" or pub.note contains "Spotlight" %}{% assign award = true %}{% endif %}
+            {% if pub.note contains "Workshop" %}{% assign award = false %}{% endif %}
+            <span class="pub__note{% if award %} pub__note--award{% endif %}">{{ pub.note }}</span>
+          {% endif %}
+        </p>
 
-      {% if pub.links %}
-        <ul class="pub__links">
-          {% for link in pub.links %}
-            <li><a class="chip" href="{{ link.url }}">{% if link.icon %}<i class="{{ link.icon }}" aria-hidden="true"></i>{% endif %}{{ link.label }}</a></li>
-          {% endfor %}
-        </ul>
-      {% endif %}
+        {% if pub.blurb %}<p class="pub__blurb">{{ pub.blurb }}</p>{% endif %}
+
+        {% if pub.links %}
+          <ul class="pub__links">
+            {% for link in pub.links %}
+              <li><a class="chip" href="{{ link.url }}">{% if link.icon %}<i class="{{ link.icon }}" aria-hidden="true"></i>{% endif %}{{ link.label }}</a></li>
+            {% endfor %}
+          </ul>
+        {% endif %}
+      </div>
     </li>
   {% endfor %}
   </ol>

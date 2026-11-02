@@ -1,17 +1,15 @@
 ---
 layout: default
 ---
-{%- assign locale = page.locale | default: layout.locale | default: site.locale %}
 
 {% comment %}
 The homepage is a single-page personal profile, not a post listing. It renders
 its own section headings, so the archive layout's page title is deliberately
-not used here.
+not used here. The photo and social links live in the intro, so the theme's
+author sidebar is not rendered either.
 {% endcomment %}
 
 <div id="main" role="main">
-  {% include sidebar.html locale=locale %}
-
   <div class="archive home">
     {{ content }}
   </div>

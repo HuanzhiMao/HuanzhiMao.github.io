@@ -2,9 +2,55 @@
    Site customizations
 
    Imported after the theme. Everything here styles the single-page profile
-   on the homepage: the intro header, the section rhythm, and the news,
-   publication, project, and student lists.
+   on the homepage: the masthead, the intro, the section rhythm, the news,
+   publication, project, and student lists, and the footer.
    ========================================================================== */
+
+/*
+   Shared pieces
+   ========================================================================== */
+
+/* White panel used for selected publications and projects. */
+%card {
+  padding: 1.15rem 1.35rem;
+  border: 1px solid $border-color;
+  border-radius: 14px;
+  background-color: $surface-color;
+  box-shadow: 0 1px 2px rgba($text-color, 0.04);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease,
+    transform 0.2s ease;
+
+  &:hover {
+    border-color: $border-color-strong;
+    box-shadow: 0 12px 28px -16px rgba($primary-color, 0.35);
+    transform: translateY(-1px);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+
+    &:hover {
+      transform: none;
+    }
+  }
+}
+
+/* Small monospace pill for venues and roles. */
+%tag {
+  display: inline-block;
+  padding: 0.2em 0.65em;
+  border: 1px solid rgba($primary-color, 0.14);
+  border-radius: 999px;
+  background-color: rgba($primary-color, 0.06);
+  color: $primary-color;
+  font-family: $monospace;
+  font-size: 0.72rem;
+  font-weight: 500;
+  font-style: normal;
+  letter-spacing: 0;
+  line-height: 1.5;
+  white-space: nowrap;
+}
 
 /*
    Global refinements
@@ -15,46 +61,8 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* The theme dims the author sidebar until hover, which reads as an
-   unfinished element on a profile page. */
-.sidebar {
-  @include breakpoint($large) {
-    opacity: 1;
-  }
-}
-
-.author__avatar img {
-  border-radius: 6px;
-}
-
-.author__name {
-  margin-bottom: 0.25em;
-  font-size: $type-size-4;
-  line-height: 1.25;
-}
-
-.author__bio {
-  margin-top: 0;
-  color: $muted-text-color;
-}
-
-.author__urls {
-  a {
-    color: $text-color;
-
-    &:hover {
-      color: $link-color;
-      text-decoration: none;
-
-      .label {
-        text-decoration: underline;
-      }
-    }
-  }
-}
-
-.page__footer {
-  font-size: $type-size-6;
+::selection {
+  background-color: rgba($gold, 0.35);
 }
 
 /*
@@ -63,41 +71,78 @@ body {
 
 .masthead {
   border-bottom: 1px solid $border-color;
+
+  &__inner-wrap {
+    max-width: calc(#{$content-width} + 2em);
+    padding-block: 0.6em;
+    font-family: $sans-serif;
+
+    @include breakpoint($x-large) {
+      max-width: calc(#{$content-width} + 2em);
+    }
+  }
 }
 
-.site-title {
-  font-weight: 600;
-  letter-spacing: -0.01em;
-}
+.greedy-nav {
+  .site-title {
+    color: $text-color;
+    font-family: $display-font;
+    font-size: 1.15rem;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
 
-.greedy-nav a.active {
-  color: $link-color;
+  .visible-links a {
+    margin-inline: 0.8rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+
+    &:before {
+      height: 2px;
+      border-radius: 2px;
+      background: $gold;
+    }
+  }
+
+  .visible-links li:last-child a {
+    margin-inline-end: 0;
+  }
 }
 
 /*
    Homepage layout
    ========================================================================== */
 
-/* The theme reserves room on the trailing side for an optional table-of-contents
-   sidebar. This page has none, so that space is reclaimed and the column is
-   capped at a readable measure instead. */
+/* The theme sizes the main column around an author sidebar and an optional
+   table-of-contents sidebar. This page has neither, so it is a single
+   centered column instead. */
+.layout--home #main {
+  max-width: calc(#{$content-width} + 2em);
+}
+
 .archive.home {
+  margin-top: 3.25rem;
+
   @include breakpoint($large) {
+    float: none;
+    width: auto;
     padding-inline-end: 0;
   }
 
   @include breakpoint($x-large) {
+    width: auto;
     padding-inline-end: 0;
   }
-}
 
-.home {
-  max-width: 46em;
+  a {
+    text-decoration-color: rgba($link-color, 0.3);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.2em;
+    transition: color 0.15s ease, text-decoration-color 0.15s ease;
 
-  /* Prose wants a shorter measure than the news and publication lists. */
-  .intro p,
-  .beyond p {
-    max-width: 38em;
+    &:hover {
+      text-decoration-color: currentColor;
+    }
   }
 
   [id] {
@@ -108,27 +153,59 @@ body {
 /* Intro ------------------------------------------------------------------ */
 
 .intro {
-  margin-bottom: 2.5em;
+  display: grid;
+  grid-template-areas:
+    "photo"
+    "head"
+    "body";
+  grid-template-columns: minmax(0, 1fr);
+
+  @include breakpoint($medium) {
+    grid-template-areas:
+      "head head"
+      "body photo";
+    grid-template-columns: minmax(0, 1fr) 13.5rem;
+    column-gap: 3rem;
+  }
+
+  &__head {
+    grid-area: head;
+    margin-bottom: 1.6rem;
+  }
 
   &__name {
-    margin: 0 0 0.15em;
-    font-size: $type-size-2;
+    margin: 0 0 0.45rem;
+    color: $text-color;
+    font-family: $display-font;
+    font-size: 2.35rem;
     font-weight: 700;
     letter-spacing: -0.02em;
-    line-height: 1.15;
+    line-height: 1.1;
+
+    @include breakpoint($medium) {
+      font-size: 2.9rem;
+    }
+  }
+
+  &__name-zh {
+    margin-inline-start: 0.2em;
+    color: $muted-text-color;
+    font-family: "Noto Serif SC", "Songti SC", "STSong", serif;
+    font-size: 0.55em;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    white-space: nowrap;
   }
 
   &__role {
-    margin: 0 0 1.25em;
+    margin: 0;
     color: $muted-text-color;
-    font-size: $type-size-4;
-    line-height: 1.4;
+    font-size: 1rem;
+    line-height: 1.6;
 
     a {
       color: inherit;
-      text-decoration: underline;
-      text-decoration-color: rgba($primary-color, 0.3);
-      text-underline-offset: 2px;
+      text-decoration-color: rgba($muted-text-color, 0.4);
 
       &:hover {
         color: $link-color;
@@ -136,45 +213,125 @@ body {
     }
   }
 
-  p {
-    font-size: $type-size-5;
-    line-height: 1.7;
+  &__photo {
+    grid-area: photo;
+    width: 8.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 16px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    box-shadow: 0 0 0 1px rgba($text-color, 0.06),
+      0 18px 36px -18px rgba($primary-color, 0.45);
+
+    @include breakpoint($medium) {
+      width: 100%;
+      margin: 0.35rem 0 0;
+    }
   }
 
-  p:last-child {
-    margin-bottom: 0;
+  &__body {
+    grid-area: body;
+
+    p {
+      margin: 0 0 1.1em;
+      font-size: 1rem;
+      line-height: 1.75;
+    }
+  }
+}
+
+/* Social and contact links under the name. */
+.social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1.15rem 0 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    margin: 0;
+  }
+
+  &__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4em;
+    padding: 0.4em 0.85em;
+    border: 1px solid $border-color-strong;
+    border-radius: 999px;
+    background-color: $surface-color;
+    color: $text-color;
+    font-size: 0.8rem;
+    font-weight: 500;
+    line-height: 1.3;
+    text-decoration: none;
+    transition: border-color 0.15s ease, color 0.15s ease,
+      box-shadow 0.15s ease;
+
+    i {
+      width: auto;
+      color: $muted-text-color;
+      transition: color 0.15s ease;
+    }
+
+    &:hover {
+      border-color: rgba($link-color, 0.5);
+      box-shadow: 0 4px 12px -6px rgba($primary-color, 0.3);
+      color: $link-color;
+
+      i {
+        color: inherit;
+      }
+    }
   }
 }
 
 /* Sections --------------------------------------------------------------- */
 
 .section {
-  margin-top: 2.75em;
+  margin-top: 4.25rem;
 
   &__title {
+    position: relative;
     display: flex;
     align-items: baseline;
     justify-content: space-between;
     gap: 1em;
-    margin: 0 0 1em;
-    padding-bottom: 0.4em;
-    border-bottom: 2px solid $primary-color;
-    font-size: $type-size-4;
-    font-weight: 700;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    margin: 0 0 1.5rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid $border-color;
+    color: $text-color;
+    font-family: $display-font;
+    font-size: 1.75rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+
+    /* A short gold segment over the start of the rule. */
+    &::after {
+      content: "";
+      position: absolute;
+      inset-inline-start: 0;
+      bottom: -2px;
+      width: 2.5rem;
+      height: 3px;
+      border-radius: 2px;
+      background-color: $gold;
+    }
   }
 
   &__title-link {
     flex: none;
-    font-size: $type-size-6;
+    font-family: $sans-serif;
+    font-size: 0.82rem;
     font-weight: 500;
-    letter-spacing: 0.02em;
-    text-transform: none;
+    letter-spacing: 0;
+    text-decoration: none;
   }
 
   > p {
-    line-height: 1.7;
+    line-height: 1.75;
   }
 }
 
@@ -189,32 +346,27 @@ body {
 
   &__item {
     display: grid;
-    grid-template-columns: 6.5em 1fr;
-    gap: 0 1em;
-    padding: 0.45em 0;
-    font-size: $type-size-5;
+    grid-template-columns: 5.25rem 1fr;
+    gap: 0 1.25rem;
+    margin: 0;
+    padding: 0.5rem 0;
+    font-size: 0.95rem;
     line-height: 1.6;
 
     @include breakpoint(max-width $small) {
       grid-template-columns: 1fr;
-      gap: 0.1em;
-    }
-
-    + .news__item {
-      border-top: 1px solid $border-color;
+      gap: 0.1rem;
     }
   }
 
   &__date {
-    color: $muted-text-color;
-    font-size: $type-size-6;
-    font-variant-numeric: tabular-nums;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
+    color: $subtle-text-color;
+    font-family: $monospace;
+    font-size: 0.78rem;
     white-space: nowrap;
 
     @include breakpoint($small) {
-      padding-top: 0.25em;
+      padding-top: 0.2em;
     }
   }
 }
@@ -225,81 +377,211 @@ body {
 
 .pubs-group {
   + .pubs-group {
-    margin-top: 2em;
+    margin-top: 1.75rem;
   }
 
   &__title {
-    margin: 0 0 0.8em;
-    color: $primary-color;
-    font-size: $type-size-5;
-    font-weight: 700;
+    margin: 0 0 0.9rem;
+    color: $muted-text-color;
+    font-family: $sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
     line-height: 1.4;
+    text-transform: uppercase;
   }
 
+  /* "Other publications" toggle, styled as a pill button. */
   &__summary {
-    padding: 0.35em 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.5rem 1rem;
+    border-radius: 999px;
+    background-color: rgba($primary-color, 0.06);
     color: $primary-color;
     cursor: pointer;
+    list-style: none;
+    transition: background-color 0.15s ease;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::before {
+      content: "";
+      width: 0.4em;
+      height: 0.4em;
+      border-inline-end: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: rotate(-45deg);
+      transition: transform 0.2s ease;
+    }
 
     &:hover {
-      color: $link-color;
+      background-color: rgba($primary-color, 0.1);
     }
 
     &:focus-visible {
       outline: 2px solid $link-color;
-      outline-offset: 4px;
+      outline-offset: 3px;
     }
 
     .pubs-group__title {
       display: inline;
       margin: 0;
       color: inherit;
+      font-size: 0.88rem;
+      letter-spacing: 0;
+      text-transform: none;
     }
   }
 
   &__count {
-    color: $muted-text-color;
     font-weight: 400;
+    opacity: 0.75;
   }
 
   &[open] > .pubs-group__summary {
-    margin-bottom: 0.8em;
+    margin-bottom: 0.5rem;
+
+    &::before {
+      transform: rotate(45deg);
+    }
   }
 }
 
 .pubs {
+  display: grid;
+  gap: 0.85rem;
   margin: 0;
   padding: 0;
   list-style: none;
-  counter-reset: pub;
 
   &__legend {
-    margin: 0 0 0.75em;
-    color: $muted-text-color;
-    font-size: $type-size-6;
+    margin: -0.5rem 0 1.25rem;
+    color: $subtle-text-color;
+    font-size: 0.8rem;
+  }
+
+  &--selected .pub {
+    @extend %card;
+  }
+
+  /* The longer tail is a plain list, so the selected cards stand out. */
+  &--other {
+    gap: 0;
+
+    .pub {
+      padding: 1rem 0;
+
+      + .pub {
+        border-top: 1px solid $border-color;
+      }
+
+      @include breakpoint($medium) {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+      }
+    }
+
+    .pub__thumb-title {
+      font-size: 1.15rem;
+    }
   }
 }
 
+/* Thumbnail beside the text from tablet width up; stacked above it on phones. */
 .pub {
-  padding: 1.1em 0;
-  font-size: $type-size-5;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0.9rem;
+  margin: 0;
 
-  + .pub {
-    border-top: 1px solid $border-color;
+  @include breakpoint($medium) {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: 1.35rem;
   }
 
-  &:first-child {
-    padding-top: 0.2em;
+  /* From tablet width up the frame stretches to the height of the text beside
+     it, and the figure is scaled to fit inside, so neither column trails off
+     into empty space. On phones it is a fixed 2:1 frame. */
+  &__thumb {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    border: 1px solid $border-color;
+    border-radius: 10px;
+    background-color: $surface-color;
+    text-decoration: none;
+    aspect-ratio: 2 / 1;
+
+    @include breakpoint($medium) {
+      min-height: 9rem;
+      aspect-ratio: auto;
+    }
+
+    img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      padding: 0.4rem;
+      object-fit: contain;
+      transition: transform 0.35s ease;
+    }
+  }
+
+  &:hover &__thumb img {
+    transform: scale(1.03);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    &__thumb img {
+      transition: none;
+    }
+
+    &:hover &__thumb img {
+      transform: none;
+    }
+  }
+
+  /* Title card for entries without an image. */
+  &__thumb-title {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 1rem;
+    background-image: linear-gradient(
+      135deg,
+      rgba($primary-color, 0.08),
+      rgba($gold, 0.22)
+    );
+    color: $primary-color;
+    font-family: $display-font;
+    font-size: 1.4rem;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1.2;
+    text-align: center;
+  }
+
+  &__body {
+    min-width: 0;
   }
 
   &__title {
-    margin: 0 0 0.3em;
-    font-size: $type-size-5;
-    font-weight: 650;
+    margin: 0 0 0.35rem;
+    font-family: $sans-serif;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: -0.005em;
     line-height: 1.4;
 
     a {
       color: $text-color;
+      text-decoration: none;
 
       &:hover {
         color: $link-color;
@@ -308,83 +590,88 @@ body {
   }
 
   &__authors {
-    margin: 0 0 0.35em;
+    margin: 0 0 0.55rem;
     color: $muted-text-color;
-    font-size: 0.95em;
-    line-height: 1.5;
+    font-size: 0.86rem;
+    line-height: 1.55;
   }
 
   &__me {
     color: $text-color;
-    font-weight: 650;
+    font-weight: 600;
   }
 
   &__meta {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
-    gap: 0.45em;
-    margin-bottom: 0.55em;
+    gap: 0.4rem 0.5rem;
+    margin: 0 0 0.65rem;
   }
 
   &__venue {
-    display: inline-block;
-    padding: 0.15em 0.55em;
-    border-radius: 3px;
-    background-color: rgba($primary-color, 0.08);
-    color: $primary-color;
-    font-size: $type-size-6;
-    font-weight: 650;
-    letter-spacing: 0.02em;
+    @extend %tag;
   }
 
   &__note {
     color: $muted-text-color;
-    font-size: $type-size-6;
+    font-size: 0.8rem;
     font-style: italic;
+
+    &--award {
+      @extend %tag;
+      border-color: rgba($gold, 0.6);
+      background-color: rgba($gold, 0.16);
+      color: $gold-text;
+      font-style: normal;
+    }
   }
 
   &__blurb {
-    margin: 0 0 0.55em;
-    color: $muted-text-color;
-    font-size: 0.95em;
+    margin: 0 0 0.7rem;
+    color: mix($text-color, $muted-text-color, 40%);
+    font-size: 0.88rem;
     line-height: 1.6;
   }
 
   &__links {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.4em;
+    gap: 0.4rem;
     margin: 0;
     padding: 0;
     list-style: none;
+
+    li {
+      margin: 0;
+    }
   }
 }
 
 /* Small pill links shared by publications and projects. */
 .chip {
-  display: inline-block;
-  padding: 0.16em 0.6em;
-  border: 1px solid $border-color;
-  border-radius: 3px;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4em;
+  padding: 0.2em 0.75em;
+  border: 1px solid $border-color-strong;
+  border-radius: 999px;
+  background-color: $surface-color;
   color: $muted-text-color;
-  font-size: $type-size-6;
-  font-weight: 600;
-  letter-spacing: 0.02em;
+  font-size: 0.75rem;
+  font-weight: 500;
   line-height: 1.6;
   text-decoration: none;
   transition: border-color 0.15s ease, color 0.15s ease,
     background-color 0.15s ease;
 
   &:hover {
-    border-color: $link-color;
-    background-color: rgba($link-color, 0.05);
+    border-color: rgba($link-color, 0.5);
+    background-color: rgba($link-color, 0.04);
     color: $link-color;
-    text-decoration: none;
   }
 
   i {
-    margin-inline-end: 0.35em;
     font-size: 0.9em;
   }
 }
@@ -394,40 +681,37 @@ body {
    ========================================================================== */
 
 .projects {
+  display: grid;
+  gap: 0.85rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
 .project {
-  padding: 1.15em 0;
-  font-size: $type-size-5;
-
-  + .project {
-    border-top: 1px solid $border-color;
-  }
-
-  &:first-child {
-    padding-top: 0.2em;
-  }
+  @extend %card;
+  margin: 0;
+  padding: 1.35rem 1.5rem;
 
   &__head {
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
-    gap: 0.5em;
-    margin-bottom: 0.3em;
+    align-items: center;
+    gap: 0.35rem 0.75rem;
+    margin-bottom: 0.5rem;
   }
 
   &__name {
     margin: 0;
-    font-size: $type-size-4;
-    font-weight: 700;
+    font-family: $display-font;
+    font-size: 1.3rem;
+    font-weight: 600;
     letter-spacing: -0.01em;
     line-height: 1.3;
 
     a {
       color: $text-color;
+      text-decoration: none;
 
       &:hover {
         color: $link-color;
@@ -436,25 +720,27 @@ body {
   }
 
   &__role {
-    color: $primary-color;
-    font-size: $type-size-6;
-    font-weight: 650;
-    letter-spacing: 0.02em;
-    text-transform: uppercase;
+    @extend %tag;
   }
 
   &__description {
-    margin: 0 0 0.6em;
-    line-height: 1.65;
+    margin: 0 0 0.85rem;
+    color: mix($text-color, $muted-text-color, 40%);
+    font-size: 0.93rem;
+    line-height: 1.7;
   }
 
   &__links {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.4em;
+    gap: 0.4rem;
     margin: 0;
     padding: 0;
     list-style: none;
+
+    li {
+      margin: 0;
+    }
   }
 }
 
@@ -463,31 +749,40 @@ body {
    ========================================================================== */
 
 .students {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.25rem;
+
+  @include breakpoint($medium) {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 1.5rem;
+  }
   margin: 0;
-  padding-inline-start: 1.2em;
-  list-style: disc;
+  padding: 0;
+  list-style: none;
 
   &__intro {
-    margin: 0 0 0.75em;
-    font-size: $type-size-5;
+    margin: -0.25rem 0 1.1rem;
+    color: $muted-text-color;
+    font-size: 0.95rem;
   }
 }
 
 .student {
   margin: 0;
-  font-size: $type-size-5;
-  line-height: 1.6;
+  padding: 0.55rem 0;
+  border-top: 1px solid $border-color;
+  font-size: 0.92rem;
+  line-height: 1.45;
   overflow-wrap: anywhere;
 
-  + .student {
-    margin-top: 0.2em;
-  }
-
   &__name {
-    font-weight: 650;
+    display: block;
+    font-weight: 600;
 
     a {
       color: $text-color;
+      text-decoration: none;
 
       &:hover {
         color: $link-color;
@@ -496,7 +791,10 @@ body {
   }
 
   &__destination {
+    display: block;
+    margin-top: 0.1rem;
     color: $muted-text-color;
+    font-size: 0.82rem;
   }
 }
 
@@ -506,10 +804,40 @@ body {
 
 .beyond {
   p {
-    line-height: 1.7;
+    max-width: 38em;
+    font-size: 1rem;
+    line-height: 1.75;
   }
 
   p:last-child {
     margin-bottom: 0;
+  }
+}
+
+/*
+   Footer
+   ========================================================================== */
+
+.page__footer {
+  margin-top: 5rem;
+  border-top: 1px solid $border-color;
+
+  footer {
+    max-width: calc(#{$content-width} + 2em);
+    margin-top: 0;
+    padding-block: 1.5rem 2.5rem;
+
+    @include breakpoint($x-large) {
+      max-width: calc(#{$content-width} + 2em);
+    }
+  }
+}
+
+.page__footer-copyright {
+  color: $subtle-text-color;
+  font-size: 0.78rem;
+
+  a {
+    color: inherit;
   }
 }
