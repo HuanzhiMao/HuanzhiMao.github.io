@@ -37,7 +37,6 @@ mean editing YAML, not HTML:
 
 | What | Where |
 | --- | --- |
-| News items (newest first) | `_data/news.yml` |
 | Selected and other publications | `_data/publications.yml` |
 | Projects | `_data/projects.yml` |
 | Past students and their next steps | `_data/students.yml` |
@@ -86,7 +85,7 @@ in YAML comments; leave unconfirmed years, current roles, and next steps blank.
 - `_includes/head/custom.html` — loads Inter, Source Serif 4, and JetBrains Mono
   from Google Fonts.
 - `_includes/footer.html` — no social links or feed; copyright uses the author's name.
-- `_includes/home/` — the social links, news, publications, projects, and students
+- `_includes/home/` — the social links, publications, projects, and students
   section templates.
 - `_sass/custom/_variables.scss` — overrides the theme's `!default` variables and
   defines the site's palette (Berkeley Blue, California Gold accents) and column width.

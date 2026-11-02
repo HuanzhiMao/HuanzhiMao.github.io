@@ -2,7 +2,7 @@
    Site customizations
 
    Imported after the theme. Everything here styles the single-page profile
-   on the homepage: the masthead, the intro, the section rhythm, the news,
+   on the homepage: the masthead, the intro, the section rhythm, the
    publication, project, and student lists, and the footer.
    ========================================================================== */
 
@@ -332,42 +332,6 @@ body {
 
   > p {
     line-height: 1.75;
-  }
-}
-
-/*
-   News
-   ========================================================================== */
-
-.news {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-
-  &__item {
-    display: grid;
-    grid-template-columns: 5.25rem 1fr;
-    gap: 0 1.25rem;
-    margin: 0;
-    padding: 0.5rem 0;
-    font-size: 0.95rem;
-    line-height: 1.6;
-
-    @include breakpoint(max-width $small) {
-      grid-template-columns: 1fr;
-      gap: 0.1rem;
-    }
-  }
-
-  &__date {
-    color: $subtle-text-color;
-    font-family: $monospace;
-    font-size: 0.78rem;
-    white-space: nowrap;
-
-    @include breakpoint($small) {
-      padding-top: 0.2em;
-    }
   }
 }
 
