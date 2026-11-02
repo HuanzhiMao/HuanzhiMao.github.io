@@ -1,0 +1,28 @@
+{% comment %}
+  Mentees ordered by undergraduate graduation year, newest first, then name.
+  Entries without a confirmed graduation year appear last.
+{% endcomment %}
+{% assign by_name = site.data.students | sort: "name" %}
+{% assign dated_students = by_name | where_exp: "student", "student.graduation_year != nil" %}
+{% assign cohorts = dated_students | group_by: "graduation_year" | sort: "name" | reverse %}
+{% assign students = "" | split: "" %}
+{% for cohort in cohorts %}
+  {% assign students = students | concat: cohort.items %}
+{% endfor %}
+{% assign undated_students = by_name | where_exp: "student", "student.graduation_year == nil" %}
+{% assign students = students | concat: undated_students %}
+
+{% if site.data.students.size > 0 %}
+<ul class="students">
+  {% for student in students %}
+    <li class="student">
+      <span class="student__name">
+        {% if student.url %}<a href="{{ student.url | escape }}">{{ student.name | escape }}</a>{% else %}{{ student.name | escape }}{% endif %}
+      </span>
+      {% if student.destination and student.graduation_expected != true %}
+        <span class="student__destination">&mdash; <span class="visually-hidden">Next: </span>{{ student.destination | escape }}</span>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>
+{% endif %}

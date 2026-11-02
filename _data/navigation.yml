@@ -9,5 +9,7 @@ main:
     url: /#publications
   - title: "Projects"
     url: /#projects
+  - title: "Past Students"
+    url: /#students
   - title: "Google Scholar"
     url: https://scholar.google.com/citations?user=A71cD1kAAAAJ

@@ -1,5 +1,6 @@
 {% comment %}
-  Publication list. Entries come from _data/publications.yml, newest first.
+  Selected publications and other publications; technical writing is omitted.
+  Entries retain their order from _data/publications.yml within each group.
   The site author's name is emphasized within each author list.
 {% endcomment %}
 {% assign me = site.author_highlight | default: "Huanzhi Mao" %}
@@ -7,12 +8,35 @@
 
 <p class="pubs__legend">* Equal contribution unless otherwise noted.</p>
 
-<ol class="pubs">
-  {% for pub in site.data.publications %}
+{% assign publication_groups = "selected,other" | split: "," %}
+{% for group in publication_groups %}
+  {% case group %}
+    {% when "selected" %}
+      {% assign group_title = "Selected Publications" %}
+    {% when "other" %}
+      {% assign group_title = "Other Publications" %}
+  {% endcase %}
+  {% if group == "other" %}
+    {% assign publications = site.data.publications | where_exp: "pub", "pub.group != 'selected'" | where_exp: "pub", "pub.group != 'writing'" %}
+  {% else %}
+    {% assign publications = site.data.publications | where: "group", group %}
+  {% endif %}
+  {% if publications.size > 0 %}
+  {% if group == "other" %}
+<details class="pubs-group" aria-labelledby="publications-{{ group }}">
+  <summary class="pubs-group__summary">
+    <h3 id="publications-{{ group }}" class="pubs-group__title">{{ group_title }} <span class="pubs-group__count">({{ publications.size }})</span></h3>
+  </summary>
+  {% else %}
+<section class="pubs-group" aria-labelledby="publications-{{ group }}">
+  <h3 id="publications-{{ group }}" class="pubs-group__title">{{ group_title }}</h3>
+  {% endif %}
+  <ol class="pubs">
+  {% for pub in publications %}
     <li class="pub">
-      <h3 class="pub__title">
+      <h4 class="pub__title">
         {% if pub.url %}<a href="{{ pub.url }}">{{ pub.title }}</a>{% else %}{{ pub.title }}{% endif %}
-      </h3>
+      </h4>
 
       <p class="pub__authors">
         {{ pub.authors | replace: me, me_html }}
@@ -34,4 +58,11 @@
       {% endif %}
     </li>
   {% endfor %}
-</ol>
+  </ol>
+  {% if group == "other" %}
+</details>
+  {% else %}
+</section>
+  {% endif %}
+  {% endif %}
+{% endfor %}

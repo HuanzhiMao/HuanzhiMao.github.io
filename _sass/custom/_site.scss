@@ -3,7 +3,7 @@
 
    Imported after the theme. Everything here styles the single-page profile
    on the homepage: the intro header, the section rhythm, and the news,
-   publication, and project lists.
+   publication, project, and student lists.
    ========================================================================== */
 
 /*
@@ -223,6 +223,50 @@ body {
    Publications
    ========================================================================== */
 
+.pubs-group {
+  + .pubs-group {
+    margin-top: 2em;
+  }
+
+  &__title {
+    margin: 0 0 0.8em;
+    color: $primary-color;
+    font-size: $type-size-5;
+    font-weight: 700;
+    line-height: 1.4;
+  }
+
+  &__summary {
+    padding: 0.35em 0;
+    color: $primary-color;
+    cursor: pointer;
+
+    &:hover {
+      color: $link-color;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $link-color;
+      outline-offset: 4px;
+    }
+
+    .pubs-group__title {
+      display: inline;
+      margin: 0;
+      color: inherit;
+    }
+  }
+
+  &__count {
+    color: $muted-text-color;
+    font-weight: 400;
+  }
+
+  &[open] > .pubs-group__summary {
+    margin-bottom: 0.8em;
+  }
+}
+
 .pubs {
   margin: 0;
   padding: 0;
@@ -411,6 +455,48 @@ body {
     margin: 0;
     padding: 0;
     list-style: none;
+  }
+}
+
+/*
+   Past students
+   ========================================================================== */
+
+.students {
+  margin: 0;
+  padding-inline-start: 1.2em;
+  list-style: disc;
+
+  &__intro {
+    margin: 0 0 0.75em;
+    font-size: $type-size-5;
+  }
+}
+
+.student {
+  margin: 0;
+  font-size: $type-size-5;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+
+  + .student {
+    margin-top: 0.2em;
+  }
+
+  &__name {
+    font-weight: 650;
+
+    a {
+      color: $text-color;
+
+      &:hover {
+        color: $link-color;
+      }
+    }
+  }
+
+  &__destination {
+    color: $muted-text-color;
   }
 }
 

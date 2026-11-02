@@ -1,7 +1,11 @@
-# Publications shown on the homepage, newest first.
+# Publications shown in two groups on the homepage, plus retained technical writing.
 #
 # Fields: title, authors, venue, note (optional), year, url (optional),
-# blurb (optional one-line highlight), links (optional).
+# blurb (optional one-line highlight), links (optional), group (optional).
+# Use group: selected for Selected Publications. Entries without a group appear
+# under Other Publications. Entries with group: writing are omitted from the homepage.
+# Each group follows this file's order. Curate selected papers manually; keep
+# other publications newest first.
 # The site author's name is emphasized automatically; see author_highlight
 # in _config.yml. Preserve equal-contribution asterisks from the paper.
 # Long author lists use "et al." while keeping the site author's name visible.
@@ -16,6 +20,7 @@
       url: "https://arxiv.org/abs/2610.15345"
 
 - title: "EasyPPO: Stabilizing the Critic Is Key"
+  group: selected
   authors: "Xuanyi Zhou*, Qiuyang Mang*, Huanzhi Mao*, Dacheng Li, Wenhao Chai, Mayank Mishra, Yichuan Wang, Karthik Narasimhan, Alvin Cheung, Joseph E. Gonzalez"
   venue: "arXiv preprint"
   url: "https://arxiv.org/abs/2609.36802"
@@ -30,6 +35,7 @@
       url: "https://github.com/EasyPPO/EasyPPO"
 
 - title: "SlackBench: Benchmarking Agents on Collaborative Projects Grounded in Real Code Repositories"
+  group: selected
   authors: "Mingxuan Li*, Huanzhi Mao*, Ruitao Zheng, Jarod Stanbury James, Yunze Li, Natanya Anderson, Joseph E. Gonzalez, Alexandros G. Dimakis"
   venue: "NeurIPS 2026"
   note: "Evaluations & Datasets Track"
@@ -39,6 +45,7 @@
       url: "https://neurips.cc/virtual/2026/poster/139475"
 
 - title: "I-PTC: Interactive Programmatic Tool Calling for Stateful Tool-Augmented Agents"
+  group: selected
   authors: "Huanzhi Mao, Chengkun Cao, Shuo Yuan, Joseph E. Gonzalez"
   venue: "NeurIPS 2026"
   url: "https://neurips.cc/virtual/2026/poster/153721"
@@ -61,6 +68,7 @@
       url: "https://github.com/FrontierCS/FrontierSmith"
 
 - title: "BFCL Audio: An Audio Function Calling Evaluation for Large Language Models"
+  group: selected
   authors: "Huanzhi Mao, Aditya Ghai, Imra Dawoodani, Tony Ginart, Shishir G. Patil, John Emmons, Joseph E. Gonzalez"
   venue: "ICML 2026"
   url: "https://proceedings.mlr.press/v306/mao26b.html"
@@ -90,7 +98,7 @@
 - title: "Characterizing Agents in Production"
   authors: "Melissa Z. Pan*, Negar Arabzadeh*, Riccardo Cogo, Yuxuan Zhu, Alexander Xiong, Lakshya A. Agrawal, Huanzhi Mao, Emma Shen, et al."
   venue: "ICML 2026"
-  note: "Oral; * Project co-leads; arXiv version titled \"Measuring Agents in Production\""
+  note: "Oral"
   url: "https://icml.cc/virtual/2026/poster/61834"
   links:
     - label: "ICML"
@@ -99,6 +107,7 @@
       url: "https://arxiv.org/abs/2512.04123"
 
 - title: "FrontierCS: Evolving Challenges for Evolving Intelligence"
+  group: selected
   authors: "Qiuyang Mang*, Wenhao Chai*, Zhifei Li*, Huanzhi Mao*, Shang Zhou*, Alexander Du*, Hanchen Li*, Shu Liu*, et al."
   venue: "ICML 2026"
   url: "https://proceedings.mlr.press/v306/mang26a.html"
@@ -184,6 +193,7 @@
       url: "https://arxiv.org/abs/2605.15177"
 
 - title: "The Berkeley Function Calling Leaderboard (BFCL): From Tool Use to Agentic Evaluation of Large Language Models"
+  group: selected
   authors: "Shishir G. Patil, Huanzhi Mao, Fanjia Yan, Charlie Cheng-Jie Ji, Vishnu Suresh, Ion Stoica, Joseph E. Gonzalez"
   venue: "ICML 2025"
   url: "https://proceedings.mlr.press/v267/patil25a.html"
@@ -198,7 +208,8 @@
       url: "https://github.com/ShishirPatil/gorilla/tree/main/berkeley-function-call-leaderboard"
 
 - title: "MFCL Vision: Benchmarking Tool Use in Multimodal Large Language Models for Visual Reasoning Tasks"
-  authors: "Huanzhi Mao*, Jad Bendarkawi*, Evan Maxwell Turner*, Ritesh Sunil Chavan*, Kevin Zhu"
+  group: selected
+  authors: "Huanzhi Mao, Jad Bendarkawi, Evan Maxwell Turner, Ritesh Sunil Chavan"
   venue: "NeurIPS 2025"
   note: "NORA Workshop, Spotlight"
   url: "https://openreview.net/forum?id=vV4tC5rhw6"
@@ -209,6 +220,21 @@
     - label: "NeurIPS"
       url: "https://neurips.cc/virtual/2025/129836"
 
+- title: "BFCL V4: Agentic Evaluation"
+  group: writing
+  authors: "Huanzhi Mao*, et al."
+  venue: "Technical Blog"
+  note: "Three-part series; July 2025"
+  url: "https://gorilla.cs.berkeley.edu/blogs/15_bfcl_v4_web_search.html"
+  blurb: "Extends BFCL to agentic evaluation of web search, memory management, and sensitivity to prompt and tool-call formats."
+  links:
+    - label: "Part 1: Web Search"
+      url: "https://gorilla.cs.berkeley.edu/blogs/15_bfcl_v4_web_search.html"
+    - label: "Part 2: Memory"
+      url: "https://gorilla.cs.berkeley.edu/blogs/16_bfcl_v4_memory.html"
+    - label: "Part 3: Format Sensitivity"
+      url: "https://gorilla.cs.berkeley.edu/blogs/17_bfcl_v4_prompt_variation.html"
+
 - title: "The Danger of Overthinking: Examining the Reasoning-Action Dilemma in Agentic Tasks"
   authors: "Alejandro Cuadron, Dacheng Li, Wenjie Ma, Xingyao Wang, Yichuan Wang, Siyuan Zhuang, Shu Liu, Luis Gaspar Schroeder, Tian Xia, Huanzhi Mao, Nicholas Thumiger, et al."
   venue: "arXiv preprint"
@@ -217,7 +243,41 @@
     - label: "arXiv"
       url: "https://arxiv.org/abs/2502.08235"
 
+- title: "BFCL V3: Multi-Turn & Multi-Step Function Calling Evaluation"
+  group: writing
+  authors: "Huanzhi Mao*, Fanjia Yan*, Charlie Cheng-Jie Ji*, Jason Huang, Vishnu Suresh, Yixin Huang, Xiaowen Yu, Joseph E. Gonzalez, Shishir G. Patil"
+  venue: "Technical Blog"
+  note: "September 2024"
+  url: "https://gorilla.cs.berkeley.edu/blogs/13_bfcl_v3_multi_turn.html"
+  blurb: "Extends BFCL to multi-turn, multi-step tool use with state-based evaluation, missing information, and long-context challenges."
+  links:
+    - label: "Blog"
+      url: "https://gorilla.cs.berkeley.edu/blogs/13_bfcl_v3_multi_turn.html"
+
+- title: "BFCL V2: Live Dataset"
+  group: writing
+  authors: "Huanzhi Mao*, Charlie Cheng-Jie Ji*, Fanjia Yan*, Tianjun Zhang, Shishir G. Patil"
+  venue: "Technical Blog"
+  note: "August 2024"
+  url: "https://gorilla.cs.berkeley.edu/blogs/12_bfcl_v2_live.html"
+  blurb: "Introduces user-contributed real-world function-calling data and examines model performance beyond curated benchmarks."
+  links:
+    - label: "Blog"
+      url: "https://gorilla.cs.berkeley.edu/blogs/12_bfcl_v2_live.html"
+
+- title: "Berkeley Function-Calling Leaderboard (BFCL V1)"
+  group: writing
+  authors: "Fanjia Yan*, Huanzhi Mao*, Charlie Cheng-Jie Ji*, Ion Stoica, Joseph E. Gonzalez, Tianjun Zhang, Shishir G. Patil"
+  venue: "Technical Blog"
+  note: "February 2024"
+  url: "https://gorilla.cs.berkeley.edu/blogs/8_berkeley_function_calling_leaderboard.html"
+  blurb: "Introduces AST matching and execution-based evaluation for single-turn function calling, including parallel calls and function relevance."
+  links:
+    - label: "Blog"
+      url: "https://gorilla.cs.berkeley.edu/blogs/8_berkeley_function_calling_leaderboard.html"
+
 - title: "Gorilla OpenFunctions v2"
+  group: writing
   authors: "Charlie Cheng-Jie Ji*, Huanzhi Mao*, Fanjia Yan*, Shishir G. Patil, Tianjun Zhang, Ion Stoica, Joseph E. Gonzalez"
   venue: "Technical Report"
   note: "Equal contribution"

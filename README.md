@@ -38,8 +38,9 @@ mean editing YAML, not HTML:
 | What | Where |
 | --- | --- |
 | News items (newest first) | `_data/news.yml` |
-| Publications (newest first) | `_data/publications.yml` |
+| Selected and other publications | `_data/publications.yml` |
 | Projects | `_data/projects.yml` |
+| Past students and their next steps | `_data/students.yml` |
 | About / Beyond research prose | `index.html` |
 | Name, bio line, social links | `_config.yml` (`author:`) |
 | Section anchors in the header nav | `_data/navigation.yml` |
@@ -47,12 +48,37 @@ mean editing YAML, not HTML:
 Each publication's author string is rendered with the site author's name
 emphasized automatically; the name to match is `author_highlight` in `_config.yml`.
 
+Publications appear in two groups: Selected Publications and Other Publications.
+Set `group: selected` for a featured paper. Entries without `group` default to
+Other Publications. Technical blogs and reports marked `group: writing` are
+retained in the data file and omitted from the homepage. Each visible group
+preserves the order in `_data/publications.yml`; curate selected papers manually
+and keep other publications newest first.
+Other Publications is collapsed by default; visitors can expand its heading to
+view the full list.
+
+Each past student has a `name` and optional `graduation_year` (undergraduate
+class year), `graduation_expected` (true for an expected graduation), `years`
+(mentoring period), `url` (personal website), and `destination` (e.g.
+`Ph.D., University` or `Engineer, Company`). The list displays only names and
+destinations; leave `destination` blank for students who have not graduated.
+Destinations are also hidden when `graduation_expected` is true. Graduation years
+are used only for sorting, and `berkeley_status` is retained only for reference.
+
+Add, edit, or remove entries in `_data/students.yml`; the file includes a
+commented example. The homepage sorts by undergraduate graduation year, newest
+first, then alphabetically within each year. Entries without a confirmed year
+appear last. A student's LinkedIn undergraduate education end year can be used
+as their class year; mark future end years as expected. The roster reflects the
+author's mentoring list. Source links and their verification date are recorded
+in YAML comments; leave unconfirmed years, current roles, and next steps blank.
+
 ## Theme customizations to preserve when upgrading
 
 - `_layouts/home.html` — renders the single-page profile; no post listing and no
   archive page title.
 - `_includes/footer.html` — no social links or feed; copyright uses the author's name.
-- `_includes/home/` — the news, publications, and projects section templates.
+- `_includes/home/` — the news, publications, projects, and students section templates.
 - `_sass/custom/_variables.scss` — overrides the theme's `!default` variables.
 - `_sass/custom/_site.scss` — styles for the homepage sections.
 - `assets/css/main.scss` — imports both custom partials around the theme.
