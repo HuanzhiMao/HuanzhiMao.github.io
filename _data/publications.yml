@@ -14,6 +14,19 @@
 # in _config.yml. Preserve equal-contribution asterisks from the paper.
 # Long author lists use "et al." while keeping the site author's name visible.
 
+- title: "GeoGuesser Bench: Benchmarking Vision-Language Agents on Interactive Geolocation"
+  group: selected
+  authors: "Huanzhi Mao*, Yichuan Wang*, Michael Koo, Wenyuan Huang, Huy Doan, Jinghan Xia, Ziyao Wang, Joseph E. Gonzalez"
+  venue: "arXiv preprint"
+  url: "https://arxiv.org/abs/2611.02698"
+  image: "/assets/images/pubs/geoguesser-bench.webp"
+  blurb: "Tests vision-language agents on 282 interactive geolocation tasks in an offline Street View environment, from pinning coordinates to finding nearby objects, with World Championship rounds as a human reference."
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2611.02698"
+    - label: "Project"
+      url: "https://huanzhimao.com/GeoGuessr-Bench/"
+
 - title: "CodeWalk: Generating Coding Benchmarks by Walking a Problem Graph"
   authors: "Jiaxin Fang, Runyuan He, Arnav Gupta, Sahil Kumawat, Huanzhi Mao, Alvin Cheung"
   venue: "arXiv preprint"
