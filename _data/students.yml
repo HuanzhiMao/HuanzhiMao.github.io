@@ -36,30 +36,27 @@
   # Undergraduate year source: https://haas.berkeley.edu/undergrad-commencement/graduates/
   graduation_year: 2026
   url: "https://www.linkedin.com/in/amitoj111/"
+  destination: "Snapchat"
 
 - name: "Imra Dawoodani"
   # Undergraduate year source: https://eecs.berkeley.edu/resources/undergrads/honors/
   graduation_year: 2026
   url: "https://www.linkedin.com/in/imradawoodani"
   # Destination source: https://eecs.berkeley.edu/resources/undergrads/honors/
-  destination: "AI engineer at a startup"
+  destination: "Perficient"
 
-- name: "Jarod Stanbury James"
-  # LinkedIn undergraduate education end year: https://www.linkedin.com/in/jarod-stanbury-james-b95497221
-  graduation_year: 2026
-  url: "https://www.linkedin.com/in/jarod-stanbury-james-b95497221"
 
 - name: "Jingzhuo Zhou"
   # LinkedIn undergraduate education end year: https://cn.linkedin.com/in/jingzhuo-zhou/en
   graduation_year: 2026
   url: "https://www.linkedin.com/in/jingzhuo-zhou/"
+  destination: "Hudson River Trading"
 
 - name: "Raymond Tsao"
   # Undergraduate year source: https://raymond112514.github.io/assets/pdf/Raymond_Resume.pdf
   graduation_year: 2026
   url: "https://raymond112514.github.io/"
   # Current Berkeley role source: https://raymond112514.github.io/
-  berkeley_status: "M.S. student in EECS"
   # Destination source: https://raymond112514.github.io/
   destination: "M.S. in EECS, UC Berkeley"
 
@@ -68,7 +65,6 @@
   graduation_year: 2026
   url: "https://shuo-yuan.github.io/"
   # Current Berkeley role source: https://shuo-yuan.github.io/assets/cv.pdf
-  berkeley_status: "M.S. student in EECS"
   # Destination source: https://shuo-yuan.github.io/
   destination: "M.S. in EECS, UC Berkeley"
 
@@ -77,7 +73,6 @@
   graduation_year: 2026
   url: "https://wesleyzheng.me/"
   # Current Berkeley role source: https://data102.org/fa26/staff/
-  berkeley_status: "M.S. student in EECS"
   # Destination source: https://wesleyzheng.me/
   destination: "M.S. in EECS, UC Berkeley"
 
@@ -86,19 +81,19 @@
   graduation_year: 2026
   url: "https://github.com/dyxg"
 
-- name: "Zhifei Li"
-  # Undergraduate year source: https://zhifei.li/cv/andylizf_cv.pdf
-  graduation_year: 2026
-  url: "https://zhifei.li/"
-  # Destination source: https://zhifei.li/
-  destination: "Ph.D. in Computer Science, Princeton University"
+# - name: "Zhifei Li"
+#   # Undergraduate year source: https://zhifei.li/cv/andylizf_cv.pdf
+#   graduation_year: 2026
+#   url: "https://zhifei.li/"
+#   # Destination source: https://zhifei.li/
+#   destination: "Ph.D. in Computer Science, Princeton University"
 
 - name: "Charlie Cheng-Jie Ji"
   # Undergraduate year source: https://www.linkedin.com/in/charlie-ji
   graduation_year: 2025
   url: "https://charliejcj.github.io/"
   # Destination source: https://www.linkedin.com/posts/resolveai_were-excited-to-welcome-charlie-cheng-jie-activity-7376672125081874432-8Bqy
-  destination: "Resolve AI"
+  destination: "Bespoke Labs"
 
 - name: "Chengkun Cao"
   # Undergraduate year source: https://www.linkedin.com/in/chengkuncao
@@ -128,11 +123,13 @@
   # Undergraduate year source: https://ca.linkedin.com/in/ruoxi-catherine-wu/zh-cn
   graduation_year: 2025
   url: "https://github.com/catherineruoxiwu"
+  destination: "Microsoft"
 
 - name: "Vishnu Suresh"
   # Undergraduate year source: https://storage.googleapis.com/ucb-commencement/documents/Spring_2025_Commencement_program.pdf
   graduation_year: 2025
   url: "https://www.linkedin.com/in/vishnusuresh27"
+  destination: "Bespoke Labs"
 
 - name: "Xiaowen Yu"
   # Undergraduate year source: https://storage.googleapis.com/ucb-commencement/documents/Spring_2025_Commencement_program.pdf
@@ -140,10 +137,6 @@
   url: "https://www.linkedin.com/in/xiaowen-yu-073649229"
   # Destination source: https://www.linkedin.com/in/xiaowen-yu-073649229
   destination: "Master's in Software Management, Carnegie Mellon University"
-
-- name: "Evan Maxwell Turner"  # LinkedIn undergraduate education end year: https://www.linkedin.com/in/evan-turner-9b7183219
-  graduation_year: 2024
-  url: "https://www.linkedin.com/in/evan-turner-9b7183219"
 
 - name: "Fanjia Yan"
   # Undergraduate year source: https://fanjia-yan.github.io/metadata/Fanjia_Resume.pdf
