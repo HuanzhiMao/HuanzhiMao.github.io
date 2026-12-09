@@ -2,17 +2,20 @@
 #
 # Fields: name, role (optional), description, url (optional), links (optional).
 # Icons are Font Awesome 6 class strings.
+# Wording follows the Open-Source Projects section of the resume.
 
 - name: "Berkeley Function Calling Leaderboard (BFCL)"
   role: "Project lead"
   url: "https://gorilla.cs.berkeley.edu/leaderboard.html"
   description: >-
-    The de facto benchmark for evaluating function calling in language models.
-    BFCL has grown from AST-based evaluation of single-turn calls (v1) through
-    user-contributed live data (v2) and multi-turn stateful execution (v3) to
-    agentic evaluation of web search, memory management, and format
-    sensitivity (v4). I run the releases, dataset, evaluation harness, and
-    model onboarding.
+    An open-source, comprehensive function-calling benchmark for LLMs, and now
+    the industry standard for agentic workflow evaluation, with over 1,300
+    citations. Featured in the model cards of Llama 3.1, FunctionGemma, Amazon
+    Nova, Qwen3, DeepSeek-R1, Nemotron, and more. I developed all five
+    iterations: expert-curated function-calling cases (v1), crowd-sourced live
+    data (v2), multi-turn, multi-step agentic tasks (v3), real-world agentic
+    settings such as web search and memory management (v4), and speech-based
+    function calling (Audio). Part of the Gorilla project, with 13k+ GitHub stars.
   links:
     - label: "Leaderboard"
       icon: "fas fa-trophy"
@@ -30,17 +33,39 @@
       icon: "fas fa-pen-nib"
       url: "https://gorilla.cs.berkeley.edu/blog.html"
 
-- name: "Gorilla"
-  role: "Top contributor"
-  url: "https://github.com/ShishirPatil/gorilla"
+- name: "FrontierCS"
+  role: "Project co-lead"
+  url: "https://github.com/FrontierCS/Frontier-CS"
   description: >-
-    The Sky Computing Lab's open-source project for teaching and evaluating
-    language models on API and tool calls — the original Gorilla model and
-    APIBench, OpenFunctions, GoEx, RAFT, the API Zoo, and BFCL. 13k+ stars.
+    A benchmark of 240+ expert-written, open-ended computer science problems,
+    from NP-hard algorithmic variants to research tasks, that have no known
+    optimal solution yet are scored automatically. Featured in ByteDance's
+    Seed 2.1 model card, and selected for the Laude Institute's
+    Slingshots // THREE (1 of 13 projects).
   links:
     - label: "Code"
       icon: "fab fa-github"
-      url: "https://github.com/ShishirPatil/gorilla"
-    - label: "Website"
+      url: "https://github.com/FrontierCS/Frontier-CS"
+    - label: "Paper"
+      icon: "fas fa-file-lines"
+      url: "https://proceedings.mlr.press/v306/mang26a.html"
+
+- name: "SlackBench"
+  role: "Project co-lead"
+  url: "https://huanzhimao.com/SlackBench/"
+  description: >-
+    A benchmark of 140 tasks set in real users' collaborative projects across
+    Slack, GitHub, and Google Docs, where agents must traverse threads, inspect
+    repository state, and synthesize evidence across conversations and code.
+    Used by OpenAI, Anthropic, Mistral, Thinking Machines, Databricks, and
+    other AI labs.
+  links:
+    - label: "Project"
       icon: "fas fa-link"
-      url: "https://gorilla.cs.berkeley.edu/"
+      url: "https://huanzhimao.com/SlackBench/"
+    - label: "Dataset"
+      icon: "fas fa-database"
+      url: "https://huggingface.co/datasets/HuanzhiMao/SlackBench"
+    - label: "Paper"
+      icon: "fas fa-file-lines"
+      url: "https://arxiv.org/abs/2611.05512"
