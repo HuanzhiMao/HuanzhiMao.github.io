@@ -27,6 +27,14 @@
     - label: "Project"
       url: "https://huanzhimao.com/GeoGuessr-Bench/"
 
+- title: "EnvOpt: Automated Optimization for Agent Environments"
+  authors: "Mingxuan Li, Huanzhi Mao, Qiuyang Mang, Hanchen Li, Joseph E. Gonzalez, Alexandros G. Dimakis"
+  venue: "arXiv preprint"
+  url: "https://arxiv.org/abs/2611.07372"
+  links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2611.07372"
+
 - title: "CodeWalk: Generating Coding Benchmarks by Walking a Problem Graph"
   authors: "Jiaxin Fang, Runyuan He, Arnav Gupta, Sahil Kumawat, Huanzhi Mao, Alvin Cheung"
   venue: "arXiv preprint"
@@ -59,9 +67,17 @@
   venue: "NeurIPS 2026"
   note: "Evaluations & Datasets Track"
   url: "https://neurips.cc/virtual/2026/poster/139475"
+  image: "/assets/images/pubs/slackbench.webp"
+  blurb: "Tests agents on 140 tasks set in a real project's Slack, GitHub, and Google Docs, from cross-platform search to spotting a free-rider. Many models fail to abstain on false-premise questions, and giving agents the data as files is more accurate and more efficient than MCP access."
   links:
+    - label: "arXiv"
+      url: "https://arxiv.org/abs/2611.05512"
     - label: "NeurIPS"
       url: "https://neurips.cc/virtual/2026/poster/139475"
+    - label: "Project"
+      url: "https://huanzhimao.com/SlackBench/"
+    - label: "Blog"
+      url: "https://bespokelabs.ai/blog/slackbench"
 
 - title: "I-PTC: Interactive Programmatic Tool Calling for Stateful Tool-Augmented Agents"
   group: selected

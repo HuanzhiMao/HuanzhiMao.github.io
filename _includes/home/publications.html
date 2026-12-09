@@ -38,7 +38,9 @@
   {% endif %}
   <ol class="pubs pubs--{{ group }}">
   {% for pub in publications %}
-    <li class="pub">
+    {% comment %} Anchor from the short title, e.g. #slackbench; the intro links here. {% endcomment %}
+    {% assign pub_id = pub.title | split: ":" | first | slugify %}
+    <li class="pub" id="{{ pub_id }}">
       {% if pub.url %}<a class="pub__thumb" href="{{ pub.url }}" tabindex="-1" aria-hidden="true">{% else %}<div class="pub__thumb" aria-hidden="true">{% endif %}
         {% if pub.image %}
           <img src="{{ pub.image | relative_url }}" alt="" loading="lazy" decoding="async">

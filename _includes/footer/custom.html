@@ -1,3 +1,20 @@
 <!-- start custom footer snippets -->
+<script>
+  /* Intro links point at publications by id. Some sit inside the collapsed
+     "Other Publications" <details>; open it so the jump lands on the entry. */
+  (function () {
+    function reveal() {
+      var id = decodeURIComponent(location.hash.slice(1));
+      var target = id && document.getElementById(id);
+      var closed = target && target.closest("details:not([open])");
+      if (closed) {
+        closed.open = true;
+        target.scrollIntoView();
+      }
+    }
+    window.addEventListener("hashchange", reveal);
+    reveal();
+  })();
+</script>
 
 <!-- end custom footer snippets -->

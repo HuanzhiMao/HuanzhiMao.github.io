@@ -6,11 +6,6 @@ permalink: /
 <section id="about" class="intro">
   <header class="intro__head">
     <h1 class="intro__name">Huanzhi (Hans) Mao <span class="intro__name-zh" lang="zh-Hans">冒峘志</span></h1>
-    <p class="intro__role">
-      Ph.D. student, <a href="https://sky.cs.berkeley.edu/">Sky Computing Lab</a>, UC Berkeley<br>
-      Advised by <a href="https://people.eecs.berkeley.edu/~jegonzal/">Joseph E. Gonzalez</a>
-      and <a href="https://people.eecs.berkeley.edu/~alexdimakis/">Alexandros G. Dimakis</a>
-    </p>
     {% include home/links.html %}
   </header>
 
@@ -18,26 +13,57 @@ permalink: /
 
   <div class="intro__body">
     <p>
-      I work on LLM agents, with a focus on tool use: how to measure what agents can
-      actually do, and what it takes to make them reliable enough to hand real tools.
+      Hi, I'm Huanzhi, a second-year Ph.D. student in the
+      <a href="https://sky.cs.berkeley.edu/">Sky Computing Lab</a> at UC Berkeley,
+      advised by Prof. <a href="https://people.eecs.berkeley.edu/~jegonzal/">Joseph E. Gonzalez</a>
+      and Prof. <a href="https://people.eecs.berkeley.edu/~alexdimakis/">Alexandros G. Dimakis</a>.
+    </p>
+
+    <p>My research is on LLM agents, in two connected areas:</p>
+
+    <ul class="interests">
+      <li class="interest">
+        <strong class="interest__name">Agent evaluation</strong>
+        <p class="interest__desc">
+          Benchmarks built to last: open-ended, long-horizon tasks that resist saturation
+          as models improve, and that reveal how agents fail, not just how often.
+        </p>
+        <ul class="interest__projects" aria-label="Agent evaluation projects">
+          <li><a href="#the-berkeley-function-calling-leaderboard-bfcl">BFCL</a></li>
+          <li><a href="#bfcl-audio">BFCL Audio</a></li>
+          <li><a href="#mfcl-vision">MFCL Vision</a></li>
+          <li><a href="#i-ptc">PTC-Bench</a></li>
+          <li><a href="#slackbench">SlackBench</a></li>
+          <li><a href="#frontiercs">FrontierCS</a></li>
+          <li><a href="#geoguesser-bench">GeoGuesser Bench</a></li>
+        </ul>
+      </li>
+      <li class="interest">
+        <strong class="interest__name">Agent post-training</strong>
+        <p class="interest__desc">
+          Turning what benchmarks expose into better agents: synthetic data pipelines
+          that scale up training, new paradigms for how agents interact with the world,
+          self-evolving environments for recursively self-improving agents, and more
+          stable reinforcement learning.
+        </p>
+        <ul class="interest__projects" aria-label="Agent post-training projects">
+          <li><a href="#frontiersmith">FrontierSmith</a></li>
+          <li><a href="#i-ptc">I-PTC</a></li>
+          <li><a href="#envopt">EnvOpt</a></li>
+          <li><a href="#easyppo">EasyPPO</a></li>
+        </ul>
+      </li>
+    </ul>
+
+    <p>
+      I've interned at Qwen and Salesforce AI Research. Before the Ph.D., I also
+      received my bachelor's degree in Computer Science from Berkeley.
     </p>
 
     <p>
-      I lead the <a href="https://gorilla.cs.berkeley.edu/leaderboard.html">Berkeley
-      Function Calling Leaderboard</a> (BFCL), the de facto benchmark for evaluating
-      function calling in language models. It began as an AST-based evaluation of
-      single-turn calls and now spans multi-turn stateful execution and agentic
-      settings — web search, memory management, and format sensitivity. BFCL is
-      developed in the open as part of the
-      <a href="https://github.com/ShishirPatil/gorilla">Gorilla</a> project (13k+ stars)
-      and ships as the <a href="https://pypi.org/project/bfcl-eval/">bfcl-eval</a> package.
-    </p>
-
-    <p>
-      I spent the summer of 2025 at Salesforce AI Research, where I built BFCL Audio,
-      an evaluation for audio-native function calling. Before the Ph.D. I studied
-      Computer Science (Honors) and Data Science at Berkeley, and served seven semesters
-      as Head TA for CS 61A, <i>Structure and Interpretation of Computer Programs</i>.
+      I'm open to collaborations and actively take on highly motivated undergraduates.
+      If you're interested, <a href="mailto:huanzhimao@berkeley.edu">email</a> is the
+      fastest way to reach me.
     </p>
   </div>
 </section>
@@ -64,11 +90,11 @@ permalink: /
 <section id="beyond" class="section beyond">
   <h2 class="section__title">Beyond Research</h2>
   <p>
-    I sail, hike, and play more board games than I can justify. In 2017 I was the
-    national champion in the Chinese Yachting Association Youth Sailing League.
+    I served seven semesters as Head TA for CS 61A, <i>Structure and Interpretation
+    of Computer Programs</i>, which enrolls over 2,000 students each semester.
   </p>
   <p>
-    If any of this overlaps with what you are working on, I would be glad to hear
-    from you — <a href="mailto:huanzhimao@berkeley.edu">email</a> is the fastest way to reach me.
+    I sail, hike, and play more board games than I can justify. In 2017 I was the
+    national champion in the Chinese Yachting Association Youth Sailing League.
   </p>
 </section>
