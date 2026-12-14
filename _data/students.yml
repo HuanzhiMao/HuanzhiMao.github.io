@@ -3,147 +3,91 @@
 # Unconfirmed years appear last. Graduation years identify undergraduate cohorts.
 # LinkedIn undergraduate education end years are accepted as class years.
 #
-# Optional fields: graduation_year, graduation_expected (true for expected years),
-# years (mentoring period), url, destination, and berkeley_status (current role).
-# berkeley_status is retained for reference and is not displayed.
-# Destinations are hidden for students with graduation_expected: true.
-# Leave unconfirmed years, current roles, and next steps blank.
+# Optional fields: graduation_year, years (mentoring period), url, and destination.
+# Leave unconfirmed years and next steps blank.
 # Sources checked on 2026-10-31; Jad and Xiaowen's master's levels confirmed by author.
 # Example:
 # - name: "Student name"
 #   graduation_year: 2027
-#   graduation_expected: true
-#   years: "2024–2026"
+# #   years: "2024–2026"
 #   url: "https://example.com"
-#   berkeley_status: "undergraduate student"
 #   destination: "Ph.D., University" # or "Engineer, Company"
 
 - name: "Aditya Ghai"
-  # Undergraduate year source: https://www.linkedin.com/in/adityaghai
   graduation_year: 2027
-  graduation_expected: true
   url: "https://www.linkedin.com/in/adityaghai"
-  # Current Berkeley role source: https://mlabatberkeley.framer.ai/about
-  berkeley_status: "undergraduate student"
 
 - name: "Mingxuan Li"
-  # LinkedIn undergraduate education end year: https://www.linkedin.com/in/mingxuan-li-04441829b
   graduation_year: 2027
-  graduation_expected: true
-  url: "https://itea1001.github.io/"
+  url: "https://www.linkedin.com/in/mingxuan-li-04441829b"
 
 - name: "Amitoj Singh"
-  # Undergraduate year source: https://haas.berkeley.edu/undergrad-commencement/graduates/
   graduation_year: 2026
   url: "https://www.linkedin.com/in/amitoj111/"
   destination: "Snapchat"
 
 - name: "Imra Dawoodani"
-  # Undergraduate year source: https://eecs.berkeley.edu/resources/undergrads/honors/
   graduation_year: 2026
   url: "https://www.linkedin.com/in/imradawoodani"
-  # Destination source: https://eecs.berkeley.edu/resources/undergrads/honors/
   destination: "Perficient"
 
-
 - name: "Jingzhuo Zhou"
-  # LinkedIn undergraduate education end year: https://cn.linkedin.com/in/jingzhuo-zhou/en
   graduation_year: 2026
   url: "https://www.linkedin.com/in/jingzhuo-zhou/"
   destination: "Hudson River Trading"
 
 - name: "Raymond Tsao"
-  # Undergraduate year source: https://raymond112514.github.io/assets/pdf/Raymond_Resume.pdf
   graduation_year: 2026
-  url: "https://raymond112514.github.io/"
-  # Current Berkeley role source: https://raymond112514.github.io/
-  # Destination source: https://raymond112514.github.io/
+  url: "https://www.linkedin.com/in/r112514"
   destination: "M.S. in EECS, UC Berkeley"
 
 - name: "Shuo Yuan"
-  # Undergraduate year source: https://shuo-yuan.github.io/assets/cv.pdf
   graduation_year: 2026
-  url: "https://shuo-yuan.github.io/"
-  # Current Berkeley role source: https://shuo-yuan.github.io/assets/cv.pdf
-  # Destination source: https://shuo-yuan.github.io/
+  url: "https://www.linkedin.com/in/shuo-yuan-395a7b281"
   destination: "M.S. in EECS, UC Berkeley"
 
 - name: "Wesley Zheng"
-  # Undergraduate year source: https://eecs.berkeley.edu/resources/undergrads/honors/
   graduation_year: 2026
-  url: "https://wesleyzheng.me/"
-  # Current Berkeley role source: https://data102.org/fa26/staff/
-  # Destination source: https://wesleyzheng.me/
+  url: "https://www.linkedin.com/in/wesley-zheng-cal"
   destination: "M.S. in EECS, UC Berkeley"
 
 - name: "Xuanyi Zhou"
-  # Undergraduate year source: https://www.linkedin.com/in/xuanyi-zhou-732b14351
   graduation_year: 2026
-  url: "https://github.com/dyxg"
-
-# - name: "Zhifei Li"
-#   # Undergraduate year source: https://zhifei.li/cv/andylizf_cv.pdf
-#   graduation_year: 2026
-#   url: "https://zhifei.li/"
-#   # Destination source: https://zhifei.li/
-#   destination: "Ph.D. in Computer Science, Princeton University"
-
-- name: "Charlie Cheng-Jie Ji"
-  # Undergraduate year source: https://www.linkedin.com/in/charlie-ji
-  graduation_year: 2025
-  url: "https://charliejcj.github.io/"
-  # Destination source: https://www.linkedin.com/posts/resolveai_were-excited-to-welcome-charlie-cheng-jie-activity-7376672125081874432-8Bqy
-  destination: "Bespoke Labs"
+  url: "https://www.linkedin.com/in/xuanyi-zhou-732b14351"
 
 - name: "Chengkun Cao"
-  # Undergraduate year source: https://www.linkedin.com/in/chengkuncao
   graduation_year: 2025
   url: "https://www.linkedin.com/in/chengkuncao"
-  # Destination source: https://www.linkedin.com/in/chengkuncao
   destination: "M.S. in EECS, UC Berkeley"
 
 - name: "Jad Bendarkawi"
-  # Undergraduate year source: https://ece.princeton.edu/news/class-day-2025-celebrates-graduating-cohort
   graduation_year: 2025
-  url: "https://www.jadbendarkawi.com/"
-  # Destination source: https://www-prod.media.mit.edu/people/?filter=student
+  url: "https://www.linkedin.com/in/jadbendarkawi"
   destination: "Master's, MIT Media Lab"
 
 - name: "Jason Huang"
-  # LinkedIn undergraduate education end year: https://www.linkedin.com/in/jasonhuang1103
   graduation_year: 2025
-  url: "https://jasonhuang1103.github.io/"
+  url: "https://www.linkedin.com/in/jasonhuang1103"
 
 - name: "Kai Wen"
-  # Undergraduate year source: https://www.linkedin.com/in/kaiwen129
   graduation_year: 2025
-  url: "https://github.com/kaiwen129"
+  url: "https://www.linkedin.com/in/kaiwen129"
+  destination: "NVIDIA"
 
 - name: "Ruoxi Wu"
-  # Undergraduate year source: https://ca.linkedin.com/in/ruoxi-catherine-wu/zh-cn
   graduation_year: 2025
-  url: "https://github.com/catherineruoxiwu"
+  url: "https://www.linkedin.com/in/ruoxi-catherine-wu"
   destination: "Microsoft"
 
 - name: "Vishnu Suresh"
-  # Undergraduate year source: https://storage.googleapis.com/ucb-commencement/documents/Spring_2025_Commencement_program.pdf
   graduation_year: 2025
   url: "https://www.linkedin.com/in/vishnusuresh27"
   destination: "Bespoke Labs"
 
 - name: "Xiaowen Yu"
-  # Undergraduate year source: https://storage.googleapis.com/ucb-commencement/documents/Spring_2025_Commencement_program.pdf
   graduation_year: 2025
   url: "https://www.linkedin.com/in/xiaowen-yu-073649229"
-  # Destination source: https://www.linkedin.com/in/xiaowen-yu-073649229
   destination: "Master's in Software Management, Carnegie Mellon University"
-
-- name: "Fanjia Yan"
-  # Undergraduate year source: https://fanjia-yan.github.io/metadata/Fanjia_Resume.pdf
-  graduation_year: 2024
-  url: "https://fanjia-yan.github.io/"
-  # Destination source: https://fanjia-yan.github.io/metadata/Fanjia_Resume.pdf
-  destination: "M.S. in EECS, UC Berkeley"
 
 - name: "Alexander Du"
   url: "https://www.linkedin.com/in/alexander-du-0268642a4"
@@ -154,5 +98,3 @@
 
 - name: "Runyuan He"
   url: "https://runyuanhe.github.io/"
-  # Current Berkeley role source: https://runyuanhe.github.io/
-  berkeley_status: "visiting undergraduate researcher"

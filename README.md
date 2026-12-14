@@ -63,20 +63,18 @@ entry's text and the figure is scaled to fit; on phones the frame is 2:1.
 Entries without one show a title card with the paper's short name instead.
 
 Each past student has a `name` and optional `graduation_year` (undergraduate
-class year), `graduation_expected` (true for an expected graduation), `years`
-(mentoring period), `url` (personal website), and `destination` (e.g.
-`Ph.D., University` or `Engineer, Company`). The list displays only names and
-destinations; leave `destination` blank for students who have not graduated.
-Destinations are also hidden when `graduation_expected` is true. Graduation years
-are used only for sorting, and `berkeley_status` is retained only for reference.
+class year), `years` (mentoring period), `url` (personal website), and
+`destination` (e.g. `Ph.D., University` or `Engineer, Company`). The list
+displays only names and destinations; leave `destination` blank for students
+who have not graduated. Graduation years are used only for sorting.
 
 Add, edit, or remove entries in `_data/students.yml`; the file includes a
 commented example. The homepage sorts by undergraduate graduation year, newest
 first, then alphabetically within each year. Entries without a confirmed year
 appear last. A student's LinkedIn undergraduate education end year can be used
-as their class year; mark future end years as expected. The roster reflects the
+as their class year. The roster reflects the
 author's mentoring list. Source links and their verification date are recorded
-in YAML comments; leave unconfirmed years, current roles, and next steps blank.
+in YAML comments; leave unconfirmed years and next steps blank.
 
 ## Theme customizations to preserve when upgrading
 
